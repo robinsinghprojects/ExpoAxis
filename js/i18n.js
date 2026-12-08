@@ -93,43 +93,49 @@
     /* 1. textContent */
     var textEls = document.querySelectorAll('[data-i18n]');
     for (var i = 0; i < textEls.length; i++) {
-      var val = t(textEls[i].getAttribute('data-i18n'));
-      if (val) textEls[i].textContent = val;
+      var textKey = textEls[i].getAttribute('data-i18n');
+      var val = t(textKey);
+      if (val && val !== textKey) textEls[i].textContent = val;
     }
 
     /* 2. innerHTML (for rich content with <br>, <span>, …) */
     var htmlEls = document.querySelectorAll('[data-i18n-html]');
     for (var j = 0; j < htmlEls.length; j++) {
-      var hval = t(htmlEls[j].getAttribute('data-i18n-html'));
-      if (hval) htmlEls[j].innerHTML = hval;
+      var htmlKey = htmlEls[j].getAttribute('data-i18n-html');
+      var hval = t(htmlKey);
+      if (hval && hval !== htmlKey) htmlEls[j].innerHTML = hval;
     }
 
     /* 3. placeholder */
     var phEls = document.querySelectorAll('[data-i18n-placeholder]');
     for (var k = 0; k < phEls.length; k++) {
-      var pval = t(phEls[k].getAttribute('data-i18n-placeholder'));
-      if (pval) phEls[k].placeholder = pval;
+      var placeholderKey = phEls[k].getAttribute('data-i18n-placeholder');
+      var pval = t(placeholderKey);
+      if (pval && pval !== placeholderKey) phEls[k].placeholder = pval;
     }
 
     /* 4. aria-label */
     var ariaEls = document.querySelectorAll('[data-i18n-aria-label]');
     for (var l = 0; l < ariaEls.length; l++) {
-      var aval = t(ariaEls[l].getAttribute('data-i18n-aria-label'));
-      if (aval) ariaEls[l].setAttribute('aria-label', aval);
+      var ariaKey = ariaEls[l].getAttribute('data-i18n-aria-label');
+      var aval = t(ariaKey);
+      if (aval && aval !== ariaKey) ariaEls[l].setAttribute('aria-label', aval);
     }
 
     /* 5. Page <title> */
     var titleEl = document.querySelector('[data-i18n-title]');
     if (titleEl) {
-      var tval = t(titleEl.getAttribute('data-i18n-title'));
-      if (tval) document.title = tval;
+      var titleKey = titleEl.getAttribute('data-i18n-title');
+      var tval = t(titleKey);
+      if (tval && tval !== titleKey) document.title = tval;
     }
 
     /* 6. Meta description */
     var metaDesc = document.querySelector('meta[name="description"][data-i18n-meta-desc]');
     if (metaDesc) {
-      var mval = t(metaDesc.getAttribute('data-i18n-meta-desc'));
-      if (mval) metaDesc.setAttribute('content', mval);
+      var metaKey = metaDesc.getAttribute('data-i18n-meta-desc');
+      var mval = t(metaKey);
+      if (mval && mval !== metaKey) metaDesc.setAttribute('content', mval);
     }
 
     /* 7. html[lang] */
