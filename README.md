@@ -1,4 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
 # ExpoAxis static website
 
 This is a static export of the original PHP site. The PHP templates have been rendered to HTML; the original CSS, JavaScript, and image assets are included.
