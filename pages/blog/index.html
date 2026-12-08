@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== PRIMARY SEO ===== -->
+  <title data-i18n-title="blog.pageTitle">Exhibition Insights &amp; Blog — ExpoAxis</title>
+  <meta name="description" data-i18n-meta-desc="blog.metaDesc" content="Expert articles on exhibition stand design, trade show strategy, ROI, and industry insights from the ExpoAxis team.">
+      <link rel="canonical" href="https://www.expoaxis.com/pages/blog/index.html">
+
+  
+  <!-- ===== FAVICONS / PWA ===== -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon/favicon-16x16.png">
+  <link rel="shortcut icon" href="../../assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../../assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- ===== FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <!-- ===== ICONS =====
+       Preload + onload swap keeps FA off the critical path.
+       window.load fallback applies the stylesheet if onload never fires
+       (blocked script, print-media trap). noscript covers no-JS. -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <script>
+  (function () {
+    var href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css';
+    function apply() {
+      if (document.querySelector('link[rel="stylesheet"][href="' + href + '"]')) return;
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = href;
+      document.head.appendChild(l);
+    }
+    var pre = document.querySelector('link[rel="preload"][as="style"][href="' + href + '"]');
+    if (pre) {
+      window.addEventListener('load', function () {
+        if (pre.rel !== 'stylesheet') apply();
+      });
+    }
+  })();
+  </script>
+
+  <!-- ===== STYLESHEETS (load order matters) ===== -->
+  <link rel="stylesheet" href="../../css/main.css">
+  <link rel="stylesheet" href="../../css/animations.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+
+  </head>
+
+<body>
+
+<!-- ===== SKIP LINK ===== -->
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar light-nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <a href="../../index.html" class="nav-logo" aria-label="ExpoAxis home">
+      <img src="../../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" class="nav-logo-img" width="612" height="408" style="height:36px;width:auto;display:block;">
+      <span class="nav-logo-text">Expo<span class="nav-logo-accent">Axis</span></span>
+    </a>
+
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="list">
+      <li><a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="nav-link" href="../about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="nav-link" href="../services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="nav-link" href="../portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="nav-link" href="../industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="nav-link" href="index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+
+    <!-- Nav right: CTA + hamburger + language switcher -->
+    <div class="nav-right">
+      <a href="../contact.html" class="btn btn-primary btn-sm"><span data-i18n="nav.getFreeQuote">Get Free Quote</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-switcher-btn" id="langSwitcherBtn" data-i18n-aria-label="nav.selectLanguage" aria-label="Select language" aria-expanded="false" aria-haspopup="listbox">
+          <span class="lang-code" id="langCode">EN</span>
+          <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown" role="listbox">
+          <button class="lang-option active" data-lang="en" role="option" aria-selected="true">
+            <span>English</span>
+          </button>
+          <button class="lang-option" data-lang="es" role="option" aria-selected="false">
+            <span>Español</span>
+          </button>
+          <button class="lang-option" data-lang="de" role="option" aria-selected="false">
+            <span>Deutsch</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="sr-only" id="mobileClose" aria-label="Close menu">Close</button>
+  <nav aria-label="Mobile navigation">
+    <ul class="mobile-nav-links" role="list">
+      <li><a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="mobile-nav-link" href="../about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="mobile-nav-link" href="../services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="mobile-nav-link" href="../portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="mobile-nav-link" href="../industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="mobile-nav-link" href="index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+    <div class="mobile-cta">
+      <a href="../contact.html" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+        <span data-i18n="nav.getFreeQuote">Get Free Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div class="mobile-lang-row">
+      <button class="mobile-lang-btn active" data-lang="en" onclick="I18n.switchTo('en')">EN</button>
+      <button class="mobile-lang-btn" data-lang="es" onclick="I18n.switchTo('es')">ES</button>
+      <button class="mobile-lang-btn" data-lang="de" onclick="I18n.switchTo('de')">DE</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ===== MAIN CONTENT (closed in footer.php) ===== -->
+<main id="main" tabindex="-1">
+
+
+<!-- ===== PAGE HERO ===== -->
+<section class="page-hero" aria-labelledby="blog-hero-heading">
+  <div class="page-hero-pattern" aria-hidden="true"></div>
+  <div class="page-hero-glow"    aria-hidden="true"></div>
+
+  <div class="container page-hero-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <span class="breadcrumb-item"><a href="../../index.html" data-i18n="breadcrumb.home">Home</a></span>
+      <span class="breadcrumb-sep" aria-hidden="true"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item active" aria-current="page" data-i18n="breadcrumb.insights">Insights</span>
+    </nav>
+
+    <div class="section-label light hero-badge-anim" data-i18n="blog.heroLabel">Expert Insights</div>
+    <h1 class="section-title light hero-title-anim" id="blog-hero-heading" style="font-size:clamp(2rem,4.5vw,3.2rem);">
+      <span data-i18n-html="blog.heroTitle">Trade Show Expertise,<br>Shared Freely.</span>
+    </h1>
+    <p class="section-subtitle light hero-sub-anim" style="margin-top:16px;max-width:560px;">
+      <span data-i18n="blog.heroSubtitle">Practical guides, design tips, and industry perspectives from a team that has built 500+ stands across Europe and beyond.</span>
+    </p>
+  </div>
+</section>
+
+
+<!-- ===== BLOG GRID ===== -->
+<section style="background:var(--bg-primary);">
+  <div class="container">
+
+    <!-- Featured Article -->
+    <article class="blog-card blog-card-featured reveal" style="margin-bottom:48px;">
+      <div class="blog-card-img">
+        <picture>
+          <source srcset="../../assets/images/blog/blog-featured.webp" type="image/webp">
+          <img src="../../assets/images/blog/blog-featured.jpg" alt="Exhibition stand ROI guide" width="1600" height="873" loading="lazy">
+        </picture>
+      </div>
+      <div class="blog-card-body">
+        <div class="blog-card-meta">
+          <span class="blog-card-tag" data-i18n="blog.featured_tag">Stand Design</span>
+          <span class="blog-card-date"><i class="far fa-calendar" aria-hidden="true"></i> April 2026</span>
+        </div>
+        <h2 class="blog-card-title" data-i18n="blog.featured_title">The Complete Guide to Exhibition Stand ROI: How to Measure Success Beyond Footfall</h2>
+        <p class="blog-card-excerpt" data-i18n="blog.featured_excerpt">Most exhibitors measure trade show success by counting visitor badges scanned. That's a start — but it's barely scratching the surface. Here's the full framework we give every client before their show.</p>
+        <a href="exhibition-stand-roi.html" class="btn btn-primary btn-sm" style="margin-top:20px;"><span data-i18n="blog.readArticle">Read Article</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </article>
+
+    <!-- Blog Grid -->
+    <div class="blog-grid">
+
+      <article class="blog-card reveal stagger-1">
+        <div class="blog-card-img">
+          <picture>
+            <source srcset="../../assets/images/blog/blog-custom-vs-modular.webp" type="image/webp">
+            <img src="../../assets/images/blog/blog-custom-vs-modular.jpg" alt="Custom vs modular exhibition stands" width="1600" height="873" loading="lazy">
+          </picture>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-tag" data-i18n="blog.article1_tag">Design Tips</span>
+            <span class="blog-card-date"><i class="far fa-calendar" aria-hidden="true"></i> March 2026</span>
+          </div>
+          <h3 class="blog-card-title" data-i18n="blog.article1_title">Custom vs. Modular: Which Exhibition Stand is Right for Your Budget?</h3>
+          <p class="blog-card-excerpt" data-i18n="blog.article1_excerpt">The decision between a fully custom stand and a modular system is rarely straightforward. We break down the trade-offs across five key dimensions.</p>
+          <a href="custom-vs-modular-exhibition-stands.html" class="blog-card-link"><span data-i18n="blog.readMore">Read More</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal stagger-2">
+        <div class="blog-card-img">
+          <picture>
+            <source srcset="../../assets/images/blog/blog-hannover-messe.webp" type="image/webp">
+            <img src="../../assets/images/blog/blog-hannover-messe.jpg" alt="Hannover Messe exhibitor guide" width="1600" height="873" loading="lazy">
+          </picture>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-tag" data-i18n="blog.article2_tag">Strategy</span>
+            <span class="blog-card-date"><i class="far fa-calendar" aria-hidden="true"></i> February 2026</span>
+          </div>
+          <h3 class="blog-card-title" data-i18n="blog.article2_title">Hannover Messe 2026: What Exhibitors Need to Know Before They Book</h3>
+          <p class="blog-card-excerpt" data-i18n="blog.article2_excerpt">From hall allocations to on-site services, here's the practical briefing we give every client planning to exhibit at Hannover Messe for the first time.</p>
+          <a href="hannover-messe-guide.html" class="blog-card-link"><span data-i18n="blog.readMore">Read More</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal stagger-3">
+        <div class="blog-card-img">
+          <picture>
+            <source srcset="../../assets/images/blog/blog-stand-lighting.webp" type="image/webp">
+            <img src="../../assets/images/blog/blog-stand-lighting.jpg" alt="Exhibition stand lighting guide" width="1600" height="873" loading="lazy">
+          </picture>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-tag" data-i18n="blog.article3_tag">Lighting</span>
+            <span class="blog-card-date"><i class="far fa-calendar" aria-hidden="true"></i> January 2026</span>
+          </div>
+          <h3 class="blog-card-title" data-i18n="blog.article3_title">Why Exhibition Stand Lighting Is the Most Under-Invested Budget Line</h3>
+          <p class="blog-card-excerpt" data-i18n="blog.article3_excerpt">Poor lighting loses visitors before they've read a single word on your stand. We show you exactly where to invest — and what to avoid.</p>
+          <a href="exhibition-stand-lighting.html" class="blog-card-link"><span data-i18n="blog.readMore">Read More</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal stagger-4">
+        <div class="blog-card-img">
+          <picture>
+            <source srcset="../../assets/images/blog/blog-gitex-dubai.webp" type="image/webp">
+            <img src="../../assets/images/blog/blog-gitex-dubai.jpg" alt="GITEX Dubai exhibition guide" width="1600" height="873" loading="lazy">
+          </picture>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-tag" data-i18n="blog.article4_tag">Dubai</span>
+            <span class="blog-card-date"><i class="far fa-calendar" aria-hidden="true"></i> December 2025</span>
+          </div>
+          <h3 class="blog-card-title" data-i18n="blog.article4_title">Exhibiting at GITEX Global: A First-Timer's Complete Handbook</h3>
+          <p class="blog-card-excerpt" data-i18n="blog.article4_excerpt">GITEX is one of the world's largest tech trade shows — and one of the most logistically demanding. Here's everything you need to plan your Dubai stand six months in advance.</p>
+          <a href="gitex-exhibitor-guide.html" class="blog-card-link"><span data-i18n="blog.readMore">Read More</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal stagger-5">
+        <div class="blog-card-img">
+          <picture>
+            <source srcset="../../assets/images/blog/blog-sustainability.webp" type="image/webp">
+            <img src="../../assets/images/blog/blog-sustainability.jpg" alt="Sustainable exhibition stands" width="1600" height="873" loading="lazy">
+          </picture>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-tag" data-i18n="blog.article5_tag">Sustainability</span>
+            <span class="blog-card-date"><i class="far fa-calendar" aria-hidden="true"></i> November 2025</span>
+          </div>
+          <h3 class="blog-card-title" data-i18n="blog.article5_title">Sustainable Exhibition Stands: What's Practical, What's Greenwashing, and What Actually Saves Money</h3>
+          <p class="blog-card-excerpt" data-i18n="blog.article5_excerpt">Sustainability in exhibition design is real — but it's also being misused as a marketing label. Here's an honest breakdown of what makes a meaningful difference.</p>
+          <a href="sustainable-exhibition-stands.html" class="blog-card-link"><span data-i18n="blog.readMore">Read More</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+      <article class="blog-card reveal stagger-6">
+        <div class="blog-card-img">
+          <picture>
+            <source srcset="../../assets/images/blog/blog-size-vs-quality.webp" type="image/webp">
+            <img src="../../assets/images/blog/blog-size-vs-quality.jpg" alt="Stand size vs quality budget guide" width="1600" height="873" loading="lazy">
+          </picture>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-card-meta">
+            <span class="blog-card-tag" data-i18n="blog.article6_tag">Planning</span>
+            <span class="blog-card-date"><i class="far fa-calendar" aria-hidden="true"></i> May 2026</span>
+          </div>
+          <h3 class="blog-card-title" data-i18n="blog.article6_title">Stand Size vs. Stand Quality: Where to Spend Your Exhibition Budget in 2026</h3>
+          <p class="blog-card-excerpt" data-i18n="blog.article6_excerpt">A smaller, better-designed stand consistently outperforms a larger, mediocre one. Here's the data — and the framework for getting more from a tighter brief.</p>
+          <a href="stand-size-vs-quality.html" class="blog-card-link"><span data-i18n="blog.readMore">Read More</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===== NEWSLETTER ===== -->
+<section style="background:var(--bg-surface);" aria-labelledby="newsletter-heading">
+  <div class="container">
+    <div class="section-header-center reveal" style="max-width:600px;margin:0 auto;">
+      <div class="section-label" data-i18n="blog.newsletterLabel">Stay Informed</div>
+      <h2 class="section-title" id="newsletter-heading" data-i18n="blog.newsletterTitle">Get Trade Show Insights in Your Inbox</h2>
+      <p class="section-subtitle">
+        <span data-i18n="blog.newsletterSubtitle">One email per month. Practical tips, event guides, and new project showcases. No spam — unsubscribe any time.</span>
+      </p>
+      <form class="newsletter-form reveal" style="margin-top:32px;display:flex;gap:12px;max-width:500px;margin-left:auto;margin-right:auto;" onsubmit="return false;">
+        <input type="email" class="form-control" data-i18n-placeholder="blog.newsletterPlaceholder" placeholder="Your work email" required aria-label="Email address" style="flex:1;">
+        <button type="submit" class="btn btn-primary" style="white-space:nowrap;"><span data-i18n="blog.newsletterBtn">Subscribe</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== CTA ===== -->
+<section class="cta-section" aria-labelledby="blog-cta-heading">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <div class="container">
+    <div class="cta-content reveal">
+      <div class="cta-text">
+        <p class="section-label light" data-i18n="blog.readyLabel">Ready to Exhibit?</p>
+        <h2 class="cta-title" id="blog-cta-heading">
+          <span data-i18n-html="blog.ctaTitle">Turn Your Reading Into<br><span class="highlight">Real Results</span></span>
+        </h2>
+        <p class="cta-subtitle" data-i18n="blog.ctaSubtitle">Our team is ready to apply these strategies to your next show. Get a free consultation today.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="../contact.html" class="btn btn-primary btn-lg">
+          <span data-i18n="blog.ctaBtn1">Get Free Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+        <a href="../portfolio.html" class="btn btn-outline-white btn-lg" data-i18n="blog.ctaBtn2">View Our Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+</main><!-- ===== /MAIN CONTENT (opened in header.php) ===== -->
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div>
+        <div class="footer-logo">
+          <img src="../../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" width="612" height="408" style="height:36px;width:auto;display:block;filter:brightness(0) invert(1);">
+          <span class="footer-logo-text">Expo<span class="footer-logo-accent">Axis</span></span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">Your dedicated exhibition partner — from first concept to final installation, across Europe and beyond.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://wa.me/34643372885" class="social-btn wa-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+
+
+      </div>
+
+      <!-- Company links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.company">Company</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../about.html" data-i18n="footer.links.aboutUs">About Us</a></li>
+          <li><a class="footer-link" href="../services.html" data-i18n="footer.links.ourServices">Our Services</a></li>
+          <li><a class="footer-link" href="../portfolio.html" data-i18n="footer.links.portfolio">Portfolio</a></li>
+          <li><a class="footer-link" href="../case-studies.html" data-i18n="footer.links.caseStudies">Case Studies</a></li>
+          <li><a class="footer-link" href="../industries.html" data-i18n="footer.links.industries">Industries</a></li>
+          <li><a class="footer-link" href="index.html" data-i18n="footer.links.insights">Insights</a></li>
+        </ul>
+      </div>
+
+      <!-- Services links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.services">Services</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../services.html#design" data-i18n="footer.links.customStandDesign">Custom Stand Design</a></li>
+          <li><a class="footer-link" href="../services.html#modular" data-i18n="footer.links.modularBooths">Modular Booths</a></li>
+          <li><a class="footer-link" href="../services.html#fabrication" data-i18n="footer.links.fabrication">Fabrication</a></li>
+          <li><a class="footer-link" href="../services.html#installation" data-i18n="footer.links.installation">Installation</a></li>
+          <li><a class="footer-link" href="../services.html#graphics" data-i18n="footer.links.graphicsBranding">Graphics &amp; Branding</a></li>
+          <li><a class="footer-link" href="../services.html#logistics" data-i18n="footer.links.storageLogistics">Storage &amp; Logistics</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.getInTouch">Get in Touch</h3>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.phone">Phone</strong>
+            <a href="tel:+34643372885">+34 643 372 885</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.email">Email</strong>
+            <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.workingHours">Working Hours</strong>
+            <span data-i18n="footer.workingHoursValue">Mon–Fri 10am–6pm CET</span>
+          </div>
+        </div>
+
+        <a href="../contact.html" class="btn btn-primary btn-sm" style="margin-top:16px;">
+          <span data-i18n="common.requestQuote">Request Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-bottom-copy">
+        &copy; <span id="currentYear">2025</span> ExpoAxis. <span data-i18n="common.allRightsReserved">All Rights Reserved.</span>
+      </p>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="../../policies/privacy-policy.html" data-i18n="common.privacyPolicy">Privacy Policy</a>
+        <a class="footer-bottom-link" href="../../policies/terms.html" data-i18n="common.termsConditions">Terms &amp; Conditions</a>
+        <a class="footer-bottom-link" href="../../policies/privacy-policy.html#cookies" data-i18n="common.cookiePolicy">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floating-btns" aria-label="Quick contact buttons">
+  <a href="tel:+34643372885"
+     class="float-btn float-phone"
+     aria-label="Call ExpoAxis">
+    <i class="fas fa-phone" aria-hidden="true"></i>
+  </a>
+  <a href="https://wa.me/34643372885"
+     class="float-btn float-whatsapp wa-link"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Message ExpoAxis on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" data-i18n-aria-label="common.backToTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- ===== COOKIE CONSENT ===== -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  <p><span data-i18n="cookie.text">We use cookies to improve your browsing experience. By continuing, you agree to our</span> <a href="../../policies/privacy-policy.html" data-i18n="cookie.policyLink">Privacy Policy</a>.</p>
+  <button class="cookie-accept" onclick="acceptCookies()" data-i18n="cookie.acceptAll">Accept All</button>
+  <button class="cookie-decline" onclick="declineCookies()" data-i18n="cookie.decline">Decline</button>
+</div>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+<!-- Load order: utilities → navbar → animations → forms -->
+<script src="../../js/i18n.js"></script>
+<script src="../../js/main.js"></script>
+<script src="../../js/navbar.js"></script>
+<script src="../../js/animations.js"></script>
+<script src="../../js/forms.js"></script>
+
+</body>
+</html>

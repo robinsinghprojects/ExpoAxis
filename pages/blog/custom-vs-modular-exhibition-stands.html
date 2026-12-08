@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== PRIMARY SEO ===== -->
+  <title>Custom vs Modular Exhibition Stands: Which is Right for You? — ExpoAxis</title>
+  <meta name="description" content="The decision between a custom and modular exhibition stand is rarely straightforward. We break down the trade-offs across five key dimensions to help you decide.">
+      <link rel="canonical" href="https://www.expoaxis.com/pages/blog/custom-vs-modular-exhibition-stands.html">
+
+  
+  <!-- ===== FAVICONS / PWA ===== -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon/favicon-16x16.png">
+  <link rel="shortcut icon" href="../../assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../../assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- ===== FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <!-- ===== ICONS =====
+       Preload + onload swap keeps FA off the critical path.
+       window.load fallback applies the stylesheet if onload never fires
+       (blocked script, print-media trap). noscript covers no-JS. -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <script>
+  (function () {
+    var href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css';
+    function apply() {
+      if (document.querySelector('link[rel="stylesheet"][href="' + href + '"]')) return;
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = href;
+      document.head.appendChild(l);
+    }
+    var pre = document.querySelector('link[rel="preload"][as="style"][href="' + href + '"]');
+    if (pre) {
+      window.addEventListener('load', function () {
+        if (pre.rel !== 'stylesheet') apply();
+      });
+    }
+  })();
+  </script>
+
+  <!-- ===== STYLESHEETS (load order matters) ===== -->
+  <link rel="stylesheet" href="../../css/main.css">
+  <link rel="stylesheet" href="../../css/animations.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+
+  </head>
+<body>
+
+<!-- ===== SKIP LINK ===== -->
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar light-nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <a href="../../index.html" class="nav-logo" aria-label="ExpoAxis home">
+      <img src="../../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" class="nav-logo-img" width="612" height="408" style="height:36px;width:auto;display:block;">
+      <span class="nav-logo-text">Expo<span class="nav-logo-accent">Axis</span></span>
+    </a>
+
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="list">
+      <li><a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="nav-link" href="../about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="nav-link" href="../services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="nav-link" href="../portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="nav-link" href="../industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="nav-link" href="index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+
+    <!-- Nav right: CTA + hamburger + language switcher -->
+    <div class="nav-right">
+      <a href="../contact.html" class="btn btn-primary btn-sm"><span data-i18n="nav.getFreeQuote">Get Free Quote</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-switcher-btn" id="langSwitcherBtn" data-i18n-aria-label="nav.selectLanguage" aria-label="Select language" aria-expanded="false" aria-haspopup="listbox">
+          <span class="lang-code" id="langCode">EN</span>
+          <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown" role="listbox">
+          <button class="lang-option active" data-lang="en" role="option" aria-selected="true">
+            <span>English</span>
+          </button>
+          <button class="lang-option" data-lang="es" role="option" aria-selected="false">
+            <span>Español</span>
+          </button>
+          <button class="lang-option" data-lang="de" role="option" aria-selected="false">
+            <span>Deutsch</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="sr-only" id="mobileClose" aria-label="Close menu">Close</button>
+  <nav aria-label="Mobile navigation">
+    <ul class="mobile-nav-links" role="list">
+      <li><a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="mobile-nav-link" href="../about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="mobile-nav-link" href="../services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="mobile-nav-link" href="../portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="mobile-nav-link" href="../industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="mobile-nav-link" href="index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+    <div class="mobile-cta">
+      <a href="../contact.html" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+        <span data-i18n="nav.getFreeQuote">Get Free Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div class="mobile-lang-row">
+      <button class="mobile-lang-btn active" data-lang="en" onclick="I18n.switchTo('en')">EN</button>
+      <button class="mobile-lang-btn" data-lang="es" onclick="I18n.switchTo('es')">ES</button>
+      <button class="mobile-lang-btn" data-lang="de" onclick="I18n.switchTo('de')">DE</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ===== MAIN CONTENT (closed in footer.php) ===== -->
+<main id="main" tabindex="-1">
+
+
+<section class="page-hero" aria-labelledby="article-heading">
+  <div class="page-hero-pattern" aria-hidden="true"></div>
+  <div class="page-hero-glow" aria-hidden="true"></div>
+  <div class="container page-hero-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <span class="breadcrumb-item"><a href="../../index.html">Home</a></span>
+      <span class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item"><a href="index.html">Insights</a></span>
+      <span class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item active">Custom vs Modular</span>
+    </nav>
+    <div class="section-label light">Design Tips</div>
+    <h1 class="section-title light hero-title-anim" id="article-heading" style="font-size:clamp(1.8rem,4vw,2.8rem);max-width:760px;">
+      Custom vs. Modular Exhibition Stands: Which is Right for Your Budget?
+    </h1>
+    <p class="section-subtitle light" style="margin-top:16px;max-width:600px;">
+      The decision is rarely straightforward. We break down the trade-offs across five key dimensions.
+    </p>
+    <div style="margin-top:20px;font-size:0.85rem;color:rgba(255,255,255,0.55);">
+      <i class="far fa-calendar"></i> March 2026 &nbsp;·&nbsp; <i class="far fa-clock"></i> 6 min read
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-primary);">
+  <div class="container-sm" style="max-width:760px;">
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+    <div class="reveal" style="color:var(--text-secondary);line-height:1.9;font-size:1.02rem;">
+      <p>When clients come to us for the first time, this is almost always the first question they ask: <em>"Should we go custom or modular?"</em> The honest answer is that both are excellent options — for different situations. In 2026, with exhibition budgets under more scrutiny than ever, making the right call on day one has never mattered more.</p>
+      <p>Here is how we think about it across five dimensions that actually matter.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">1. Visual Impact</h2>
+      <p><strong>Custom wins.</strong> A fully bespoke stand is designed from zero around your brand — the geometry, the materials, the lighting, the furniture, all of it. Nothing is constrained by a system's existing components. If your goal is to be the most visually distinctive stand in the hall, custom is the path.</p>
+      <p>That said, modern modular systems have closed the gap significantly. A well-configured modular stand with high-quality graphics, architectural lighting, and branded furniture can look indistinguishable from a custom build to most visitors.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">2. Budget</h2>
+      <p><strong>It depends on how many shows you do.</strong> Custom stands have a higher upfront cost but can be more economical over a multi-year exhibition programme if the same stand is used repeatedly. A common mistake: buying a custom stand for a single show and then storing it for two years. If that describes your situation, modular will almost certainly serve you better.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">3. Flexibility</h2>
+      <p><strong>Modular wins clearly.</strong> If you exhibit at shows with different floor space allocations — say 36 sqm at one show and 72 sqm at another — a modular system adapts. A custom stand built for 72 sqm cannot be used at 36 sqm without significant rework.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">4. Lead Time</h2>
+      <p><strong>Modular is faster to deploy.</strong> Custom stand fabrication typically requires 3–4 weeks after design approval. A modular system can often be configured and shipped in less time — important if a new show gets added to your calendar at short notice.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">5. Brand Differentiation</h2>
+      <p><strong>Custom wins for brands where the stand is a product.</strong> If you are a luxury brand, a premium technology company, or a business where the physical environment communicates your positioning directly — custom is worth the investment. For most B2B exhibitors, a well-executed modular stand with strong graphics and good lighting will outperform an average custom build every time.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Our Recommendation</h2>
+      <p>For first-time exhibitors or companies with variable show schedules: <strong>start with a premium modular system</strong>. For established exhibitors with a fixed annual show calendar and a clear brand positioning: <strong>invest in custom</strong>.</p>
+
+      <div style="background:var(--bg-surface);border-left:4px solid var(--orange);padding:24px 28px;border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:40px 0;">
+        <p style="margin:0;font-style:italic;color:var(--text-primary);font-size:1.05rem;">"The best stand is the one built around the clearest understanding of your audience, your goals, and how many shows a year you actually exhibit at."</p>
+      </div>
+
+      <p>Not sure which direction is right for you? <a href="../contact.html" style="color:var(--orange);">Send us your brief</a> and we will give you an honest recommendation — including cases where we suggest the option that costs less.</p>
+    </div>
+    </div><!-- /en -->
+
+    <!-- ESPAÑOL -->
+    <div data-lang="es" style="display:none">
+    <div class="reveal" style="color:var(--text-secondary);line-height:1.9;font-size:1.02rem;">
+      <p>Cuando los clientes acuden a nosotros por primera vez, esta es casi siempre la primera pregunta que hacen: <em>"¿Deberíamos ir con un stand personalizado o modular?"</em> La respuesta honesta es que ambos son excelentes opciones — para situaciones diferentes. En 2026, con los presupuestos de exposición bajo escrutinio constante, tomar la decisión correcta desde el primer día es más importante que nunca.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">1. Impacto Visual</h2>
+      <p><strong>Gana el personalizado.</strong> Un stand completamente a medida se diseña desde cero alrededor de tu marca. Nada está limitado por los componentes existentes de un sistema. Si tu objetivo es ser el stand más visualmente distintivo del pabellón, el personalizado es el camino.</p>
+      <p>Los sistemas modulares modernos han reducido significativamente la brecha. Un stand modular bien configurado con gráficas de alta calidad e iluminación arquitectónica puede parecer indistinguible de un stand personalizado.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">2. Presupuesto</h2>
+      <p><strong>Depende de cuántas ferias hagas.</strong> Los stands personalizados tienen un coste inicial mayor, pero pueden ser más económicos a lo largo de un programa de varios años. Un error común: comprar un stand personalizado para una sola feria y luego almacenarlo durante dos años. Si esa es tu situación, el modular casi con certeza te servirá mejor.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">3. Flexibilidad</h2>
+      <p><strong>El modular gana claramente.</strong> Si expones en ferias con diferentes asignaciones de espacio — 36 m² en una y 72 m² en otra — un sistema modular se adapta. Un stand personalizado construido para 72 m² no puede usarse en 36 m² sin un reacondicionamiento significativo.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">4. Tiempo de Entrega</h2>
+      <p><strong>El modular se despliega más rápido.</strong> La fabricación personalizada requiere 3–4 semanas tras la aprobación del diseño. Un sistema modular puede configurarse en menos tiempo — importante si una nueva feria se añade a tu calendario con poco margen.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">5. Diferenciación de Marca</h2>
+      <p><strong>El personalizado gana para marcas donde el stand es un producto.</strong> Para la mayoría de los expositores B2B, un stand modular bien ejecutado con gráficas sólidas y buena iluminación superará a un stand personalizado mediocre en todo momento.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Nuestra Recomendación</h2>
+      <p>Para expositores por primera vez: <strong>empieza con un sistema modular premium</strong>. Para expositores establecidos con un calendario anual fijo: <strong>invierte en personalizado</strong>.</p>
+
+      <div style="background:var(--bg-surface);border-left:4px solid var(--orange);padding:24px 28px;border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:40px 0;">
+        <p style="margin:0;font-style:italic;color:var(--text-primary);font-size:1.05rem;">"El mejor stand es el que se construye alrededor de la comprensión más clara de tu audiencia, tus objetivos y cuántas ferias haces al año."</p>
+      </div>
+
+      <p>¿No estás seguro de qué dirección es la correcta para ti? <a href="../contact.html" style="color:var(--orange);">Envíanos tu brief</a> y te daremos una recomendación honesta.</p>
+    </div>
+    </div><!-- /es -->
+
+    <!-- DEUTSCH -->
+    <div data-lang="de" style="display:none">
+    <div class="reveal" style="color:var(--text-secondary);line-height:1.9;font-size:1.02rem;">
+      <p>Wenn Kunden zum ersten Mal zu uns kommen, ist dies fast immer die erste Frage: <em>"Sollen wir mit einem individuellen oder modularen Stand arbeiten?"</em> Im Jahr 2026, in dem Messeetats weiterhin kritisch hinterfragt werden, war die richtige Entscheidung am ersten Tag noch nie so wichtig.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">1. Visueller Eindruck</h2>
+      <p><strong>Individuell gewinnt.</strong> Ein vollständig maßgefertigter Stand wird von Grund auf rund um Ihre Marke entworfen. Allerdings haben moderne Modulsysteme die Lücke erheblich geschlossen — ein gut konfigurierter Modulstand mit hochwertigen Grafiken und architektonischer Beleuchtung kann von einem individuellen Stand kaum zu unterscheiden sein.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">2. Budget</h2>
+      <p><strong>Es hängt von der Anzahl der Messen ab.</strong> Individuelle Stände haben höhere Vorabkosten, können aber über mehrere Jahre wirtschaftlicher sein. Ein häufiger Fehler: einen individuellen Stand für eine einzige Messe kaufen und dann zwei Jahre einlagern. In diesem Fall ist modular fast immer die bessere Wahl.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">3. Flexibilität</h2>
+      <p><strong>Modular gewinnt klar.</strong> Wenn Sie auf Messen mit unterschiedlichen Flächenzuteilungen ausstellen, passt sich ein Modulsystem an. Ein individueller Stand für 72 qm kann ohne erheblichen Umbau nicht auf 36 qm eingesetzt werden.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">4. Vorlaufzeit</h2>
+      <p><strong>Modular ist schneller einsatzbereit.</strong> Die Fertigung eines individuellen Standes erfordert 3–4 Wochen nach Designfreigabe. Ein Modulsystem kann oft schneller konfiguriert und versendet werden.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">5. Markendifferenzierung</h2>
+      <p><strong>Individuell gewinnt für Marken, bei denen der Stand ein Produkt ist.</strong> Für die meisten B2B-Aussteller wird ein gut ausgeführter Modulstand mit starken Grafiken und guter Beleuchtung immer einen durchschnittlichen individuellen Stand übertreffen.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Unsere Empfehlung</h2>
+      <p>Für Erstaussteller: <strong>starten Sie mit einem Premium-Modulsystem</strong>. Für etablierte Aussteller mit festem Jahreskalender: <strong>investieren Sie in individuell</strong>.</p>
+
+      <div style="background:var(--bg-surface);border-left:4px solid var(--orange);padding:24px 28px;border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:40px 0;">
+        <p style="margin:0;font-style:italic;color:var(--text-primary);font-size:1.05rem;">"Der beste Stand ist der, der rund um das klarste Verständnis Ihrer Zielgruppe, Ihrer Ziele und der Anzahl Ihrer jährlichen Messen gebaut wird."</p>
+      </div>
+
+      <p>Nicht sicher, welche Richtung die richtige für Sie ist? <a href="../contact.html" style="color:var(--orange);">Senden Sie uns Ihr Brief</a> und wir geben Ihnen eine ehrliche Empfehlung.</p>
+    </div>
+    </div><!-- /de -->
+
+    <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border-light);" class="reveal">
+      <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Back to Insights</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <div class="container">
+    <div class="cta-content reveal">
+      <div class="cta-text">
+        <p class="section-label light">Not Sure Which to Choose?</p>
+        <h2 class="cta-title">Get a Free Consultation &amp;<br><span class="highlight">3D Concept in 48 Hours</span></h2>
+        <p class="cta-subtitle">Tell us your show and goals. We'll recommend the right approach and show you what it looks like.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="../contact.html" class="btn btn-primary btn-lg">Request Free Quote <i class="fas fa-arrow-right"></i></a>
+        <a href="../portfolio.html" class="btn btn-outline-white btn-lg">View Our Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+</main><!-- ===== /MAIN CONTENT (opened in header.php) ===== -->
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div>
+        <div class="footer-logo">
+          <img src="../../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" width="612" height="408" style="height:36px;width:auto;display:block;filter:brightness(0) invert(1);">
+          <span class="footer-logo-text">Expo<span class="footer-logo-accent">Axis</span></span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">Your dedicated exhibition partner — from first concept to final installation, across Europe and beyond.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://wa.me/34643372885" class="social-btn wa-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+
+
+      </div>
+
+      <!-- Company links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.company">Company</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../about.html" data-i18n="footer.links.aboutUs">About Us</a></li>
+          <li><a class="footer-link" href="../services.html" data-i18n="footer.links.ourServices">Our Services</a></li>
+          <li><a class="footer-link" href="../portfolio.html" data-i18n="footer.links.portfolio">Portfolio</a></li>
+          <li><a class="footer-link" href="../case-studies.html" data-i18n="footer.links.caseStudies">Case Studies</a></li>
+          <li><a class="footer-link" href="../industries.html" data-i18n="footer.links.industries">Industries</a></li>
+          <li><a class="footer-link" href="index.html" data-i18n="footer.links.insights">Insights</a></li>
+        </ul>
+      </div>
+
+      <!-- Services links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.services">Services</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../services.html#design" data-i18n="footer.links.customStandDesign">Custom Stand Design</a></li>
+          <li><a class="footer-link" href="../services.html#modular" data-i18n="footer.links.modularBooths">Modular Booths</a></li>
+          <li><a class="footer-link" href="../services.html#fabrication" data-i18n="footer.links.fabrication">Fabrication</a></li>
+          <li><a class="footer-link" href="../services.html#installation" data-i18n="footer.links.installation">Installation</a></li>
+          <li><a class="footer-link" href="../services.html#graphics" data-i18n="footer.links.graphicsBranding">Graphics &amp; Branding</a></li>
+          <li><a class="footer-link" href="../services.html#logistics" data-i18n="footer.links.storageLogistics">Storage &amp; Logistics</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.getInTouch">Get in Touch</h3>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.phone">Phone</strong>
+            <a href="tel:+34643372885">+34 643 372 885</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.email">Email</strong>
+            <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.workingHours">Working Hours</strong>
+            <span data-i18n="footer.workingHoursValue">Mon–Fri 10am–6pm CET</span>
+          </div>
+        </div>
+
+        <a href="../contact.html" class="btn btn-primary btn-sm" style="margin-top:16px;">
+          <span data-i18n="common.requestQuote">Request Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-bottom-copy">
+        &copy; <span id="currentYear">2025</span> ExpoAxis. <span data-i18n="common.allRightsReserved">All Rights Reserved.</span>
+      </p>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="../../policies/privacy-policy.html" data-i18n="common.privacyPolicy">Privacy Policy</a>
+        <a class="footer-bottom-link" href="../../policies/terms.html" data-i18n="common.termsConditions">Terms &amp; Conditions</a>
+        <a class="footer-bottom-link" href="../../policies/privacy-policy.html#cookies" data-i18n="common.cookiePolicy">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floating-btns" aria-label="Quick contact buttons">
+  <a href="tel:+34643372885"
+     class="float-btn float-phone"
+     aria-label="Call ExpoAxis">
+    <i class="fas fa-phone" aria-hidden="true"></i>
+  </a>
+  <a href="https://wa.me/34643372885"
+     class="float-btn float-whatsapp wa-link"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Message ExpoAxis on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" data-i18n-aria-label="common.backToTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- ===== COOKIE CONSENT ===== -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  <p><span data-i18n="cookie.text">We use cookies to improve your browsing experience. By continuing, you agree to our</span> <a href="../../policies/privacy-policy.html" data-i18n="cookie.policyLink">Privacy Policy</a>.</p>
+  <button class="cookie-accept" onclick="acceptCookies()" data-i18n="cookie.acceptAll">Accept All</button>
+  <button class="cookie-decline" onclick="declineCookies()" data-i18n="cookie.decline">Decline</button>
+</div>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+<!-- Load order: utilities → navbar → animations → forms -->
+<script src="../../js/i18n.js"></script>
+<script src="../../js/main.js"></script>
+<script src="../../js/navbar.js"></script>
+<script src="../../js/animations.js"></script>
+<script src="../../js/forms.js"></script>
+
+</body>
+</html>

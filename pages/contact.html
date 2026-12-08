@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== PRIMARY SEO ===== -->
+  <title data-i18n-title="contact.pageTitle">Contact ExpoAxis — Get Your Free Exhibition Stand Quote</title>
+  <meta name="description" data-i18n-meta-desc="contact.metaDesc" content="Request a free exhibition stand quote from ExpoAxis. We respond with a 3D concept and pricing within 48 hours. Call, email, or fill out our brief form.">
+      <link rel="canonical" href="https://www.expoaxis.com/pages/contact.html">
+
+  
+  <!-- ===== FAVICONS / PWA ===== -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon/favicon-16x16.png">
+  <link rel="shortcut icon" href="../assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- ===== FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <!-- ===== ICONS =====
+       Preload + onload swap keeps FA off the critical path.
+       window.load fallback applies the stylesheet if onload never fires
+       (blocked script, print-media trap). noscript covers no-JS. -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <script>
+  (function () {
+    var href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css';
+    function apply() {
+      if (document.querySelector('link[rel="stylesheet"][href="' + href + '"]')) return;
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = href;
+      document.head.appendChild(l);
+    }
+    var pre = document.querySelector('link[rel="preload"][as="style"][href="' + href + '"]');
+    if (pre) {
+      window.addEventListener('load', function () {
+        if (pre.rel !== 'stylesheet') apply();
+      });
+    }
+  })();
+  </script>
+
+  <!-- ===== STYLESHEETS (load order matters) ===== -->
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+
+  </head>
+
+<body>
+
+<!-- ===== SKIP LINK ===== -->
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar light-nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <a href="../index.html" class="nav-logo" aria-label="ExpoAxis home">
+      <img src="../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" class="nav-logo-img" width="612" height="408" style="height:36px;width:auto;display:block;">
+      <span class="nav-logo-text">Expo<span class="nav-logo-accent">Axis</span></span>
+    </a>
+
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="list">
+      <li><a class="nav-link" href="../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="nav-link" href="about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="nav-link" href="services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="nav-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="nav-link" href="industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="nav-link" href="blog/index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+
+    <!-- Nav right: CTA + hamburger + language switcher -->
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-primary btn-sm"><span data-i18n="nav.getFreeQuote">Get Free Quote</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-switcher-btn" id="langSwitcherBtn" data-i18n-aria-label="nav.selectLanguage" aria-label="Select language" aria-expanded="false" aria-haspopup="listbox">
+          <span class="lang-code" id="langCode">EN</span>
+          <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown" role="listbox">
+          <button class="lang-option active" data-lang="en" role="option" aria-selected="true">
+            <span>English</span>
+          </button>
+          <button class="lang-option" data-lang="es" role="option" aria-selected="false">
+            <span>Español</span>
+          </button>
+          <button class="lang-option" data-lang="de" role="option" aria-selected="false">
+            <span>Deutsch</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="sr-only" id="mobileClose" aria-label="Close menu">Close</button>
+  <nav aria-label="Mobile navigation">
+    <ul class="mobile-nav-links" role="list">
+      <li><a class="mobile-nav-link" href="../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="mobile-nav-link" href="about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="mobile-nav-link" href="services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="mobile-nav-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="mobile-nav-link" href="industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="mobile-nav-link" href="blog/index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+    <div class="mobile-cta">
+      <a href="contact.html" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+        <span data-i18n="nav.getFreeQuote">Get Free Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div class="mobile-lang-row">
+      <button class="mobile-lang-btn active" data-lang="en" onclick="I18n.switchTo('en')">EN</button>
+      <button class="mobile-lang-btn" data-lang="es" onclick="I18n.switchTo('es')">ES</button>
+      <button class="mobile-lang-btn" data-lang="de" onclick="I18n.switchTo('de')">DE</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ===== MAIN CONTENT (closed in footer.php) ===== -->
+<main id="main" tabindex="-1">
+
+
+<!-- ===== PAGE HERO ===== -->
+<section class="page-hero">
+  <div class="page-hero-pattern" aria-hidden="true"></div>
+  <div class="page-hero-glow"    aria-hidden="true"></div>
+  <div class="container page-hero-content">
+    <nav class="breadcrumb">
+      <span class="breadcrumb-item"><a href="../index.html" data-i18n="breadcrumb.home">Home</a></span>
+      <span class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item active" data-i18n="breadcrumb.contact">Contact</span>
+    </nav>
+    <div class="section-label light hero-badge-anim">
+      <i class="fas fa-clock" style="margin-right:4px;"></i> <span data-i18n="contact.heroLabel">We Respond Within 24 Hours</span>
+    </div>
+    <h1 class="section-title light hero-title-anim" style="font-size:clamp(2rem,4.5vw,3.2rem);">
+      <span data-i18n-html="contact.heroTitle">Get Your Free<br>Exhibition Stand Quote</span>
+    </h1>
+    <p class="section-subtitle light hero-sub-anim" style="margin-top:16px;max-width:540px;">
+      <span data-i18n="contact.heroSubtitle">Tell us about your next show. We'll send a free 3D concept and accurate quote within 48 hours — no obligation, no sales pressure.</span>
+    </p>
+  </div>
+</section>
+
+
+<!-- ===== CONTACT SECTION ===== -->
+<section style="background:var(--bg-surface);">
+  <div class="container">
+    <div class="contact-two-col">
+
+      <!-- Left: info + trust signals -->
+      <div class="reveal-left">
+        <div class="section-label" data-i18n="contact.reachUsLabel">Reach Us</div>
+        <h2 class="section-title" style="margin-bottom:32px;" data-i18n="contact.talkToTeamTitle">Talk to Our Team</h2>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <div class="contact-info-label" data-i18n="contact.phoneLabel">Phone</div>
+            <div class="contact-info-value">
+              <a href="tel:+34643372885">+34 643 372 885</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <div class="contact-info-label" data-i18n="contact.emailLabel">Email</div>
+            <div class="contact-info-value">
+              <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <div class="contact-info-label" data-i18n="contact.whatsappLabel">WhatsApp</div>
+            <div class="contact-info-value">
+              <a href="https://wa.me/34643372885" class="wa-link" target="_blank" rel="noopener noreferrer" data-i18n="contact.whatsappLink">Message us on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <div class="contact-info-label" data-i18n="contact.hoursLabel">Working Hours</div>
+            <div class="contact-info-value" data-i18n="contact.hoursValue">Mon – Fri &nbsp;10:00am – 6:00pm CET</div>
+          </div>
+        </div>
+
+        <!-- Trust bullets -->
+        <div style="margin-top:40px;padding:28px;background:var(--bg-primary);border-radius:var(--radius-xl);border:1px solid var(--border-light);">
+          <div style="font-family:var(--font-heading);font-weight:700;font-size:0.95rem;color:var(--text-primary);margin-bottom:18px;">
+            <span data-i18n="contact.trustTitle">What happens after you send your brief?</span>
+          </div>
+          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:14px;">
+            <li style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--text-secondary);">
+              <i class="fas fa-check-circle" style="color:var(--orange);margin-top:2px;flex-shrink:0;"></i>
+              <span data-i18n="contact.trust1">We review your brief and assign a senior project manager within 2 hours.</span>
+            </li>
+            <li style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--text-secondary);">
+              <i class="fas fa-check-circle" style="color:var(--orange);margin-top:2px;flex-shrink:0;"></i>
+              <span data-i18n="contact.trust2">A free photorealistic 3D concept is delivered within 48 business hours.</span>
+            </li>
+            <li style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--text-secondary);">
+              <i class="fas fa-check-circle" style="color:var(--orange);margin-top:2px;flex-shrink:0;"></i>
+              <span data-i18n="contact.trust3">We include a transparent, itemised quotation with no hidden costs.</span>
+            </li>
+            <li style="display:flex;align-items:flex-start;gap:12px;font-size:0.88rem;color:var(--text-secondary);">
+              <i class="fas fa-check-circle" style="color:var(--orange);margin-top:2px;flex-shrink:0;"></i>
+              <span data-i18n="contact.trust4">No obligation to proceed — the concept is yours to keep either way.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Right: form -->
+      <div class="reveal-right">
+        <div class="contact-form-card">
+          <h3 style="font-family:var(--font-heading);font-weight:700;font-size:1.3rem;color:var(--text-primary);margin-bottom:6px;" data-i18n="contact.formTitle">Send Your Brief</h3>
+          <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:28px;" data-i18n="contact.formSubtitle">All fields marked * are required.</p>
+
+          <form class="contact-form" action="mailto:robin.singh@expoaxis.com" method="POST" enctype="text/plain">
+            <input type="hidden" name="from_name" value="ExpoAxis Website">
+            <input type="hidden" name="redirect" value="false">
+            <!-- Honeypot — catches bots, invisible to real users -->
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="c-name" data-i18n="contact.form.nameLabel">Full Name *</label>
+                <input class="form-control" type="text" id="c-name" name="name" data-i18n-placeholder="contact.form.namePlaceholder" placeholder="John Smith" required aria-required="true">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-company" data-i18n="contact.form.companyLabel">Company Name</label>
+                <input class="form-control" type="text" id="c-company" name="company" data-i18n-placeholder="contact.form.companyPlaceholder" placeholder="Your Company Ltd.">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="c-email" data-i18n="contact.form.emailLabel">Email Address *</label>
+                <input class="form-control" type="email" id="c-email" name="email" data-i18n-placeholder="contact.form.emailPlaceholder" placeholder="you@company.com" required aria-required="true">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-phone" data-i18n="contact.form.phoneLabel">Phone Number</label>
+                <input class="form-control" type="tel" id="c-phone" name="phone" data-i18n-placeholder="contact.form.phonePlaceholder" placeholder="+49 000 000 0000">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="c-show" data-i18n="contact.form.showLabel">Exhibition / Show Name *</label>
+                <input class="form-control" type="text" id="c-show" name="show" data-i18n-placeholder="contact.form.showPlaceholder" placeholder="e.g. Frankfurt Book Fair 2025" required aria-required="true">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-size" data-i18n="contact.form.sizeLabel">Stand Size (sqm)</label>
+                <input class="form-control" type="text" id="c-size" name="size" data-i18n-placeholder="contact.form.sizePlaceholder" placeholder="e.g. 36 sqm (6×6)">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="c-message" data-i18n="contact.form.messageLabel">Project Details *</label>
+              <textarea class="form-control form-control-textarea" id="c-message" name="message" data-i18n-placeholder="contact.form.messagePlaceholder" placeholder="Tell us about your goals, brand style, any special requirements, and your timeline..." required aria-required="true"></textarea>
+            </div>
+
+            <!-- GDPR Consent — mandatory -->
+            <div class="form-consent-group">
+              <label class="form-consent-label">
+                <input type="checkbox" name="consent" id="c-consent" required aria-required="true">
+                <span data-i18n-html="contact.privacyConsent">
+                  I have read and agree to the <a href="../policies/privacy-policy.html" target="_blank" rel="noopener" onclick="event.stopPropagation()">Privacy Policy</a>. I consent to ExpoAxis storing and processing my personal data to respond to this enquiry. *
+                </span>
+              </label>
+            </div>
+
+            <div class="form-success" role="alert"></div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;margin-top:8px;">
+              <span data-i18n="contact.form.submitBtn">Send My Brief</span> <i class="fas fa-paper-plane" aria-hidden="true"></i>
+            </button>
+
+            <p style="font-size:0.78rem;color:var(--text-tertiary);text-align:center;margin-top:16px;">
+              <i class="fas fa-lock" style="margin-right:4px;"></i>
+              <span data-i18n-html="contact.dataSecurityNote">Your data is handled securely under GDPR. See our <a href="../policies/privacy-policy.html" style="color:var(--text-tertiary);text-decoration:underline;">Privacy Policy</a>.</span>
+            </p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== FAQ ===== -->
+<section style="background:var(--bg-primary);" aria-labelledby="faq-heading">
+  <div class="container-sm">
+
+    <div class="section-header-center reveal">
+      <div class="section-label" data-i18n="contact.faqLabel">FAQ</div>
+      <h2 class="section-title" id="faq-heading" data-i18n="contact.faqTitle">Common Questions</h2>
+    </div>
+
+    <div role="list">
+      <div class="faq-item reveal stagger-1">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-i18n="contact.faq1Q">How quickly can you deliver a 3D concept?</span>
+          <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner" data-i18n="contact.faq1A">We deliver photorealistic 3D renders and a floor plan within 48 business hours of receiving your brief and stand specifications. The concept is free and yours to keep regardless of whether you proceed.</div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal stagger-2">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-i18n="contact.faq2Q">Which countries do you operate in?</span>
+          <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner" data-i18n="contact.faq2A">We deliver projects across Europe — Germany, Italy, Spain, Poland, UK, Switzerland, France, and Netherlands — and internationally in Dubai (UAE) and Canada. Our local crews attend all major venues in these regions.</div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal stagger-3">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-i18n="contact.faq3Q">How long does it take to fabricate and install a stand?</span>
+          <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner" data-i18n="contact.faq3A">Once design is approved, fabrication takes 2–4 weeks depending on complexity. We arrive at the venue 24–48 hours before exhibition opening to complete build-up and final dressing.</div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal stagger-4">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-i18n="contact.faq4Q">Do you handle storage between shows?</span>
+          <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner" data-i18n="contact.faq4A">Yes. After each show we dismantle, transport, refurbish, and store your stand in our secure warehouse. When your next show is confirmed, the stand is refreshed with updated graphics and shipped to the new venue.</div>
+        </div>
+      </div>
+
+      <div class="faq-item reveal stagger-5">
+        <button class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
+          <span data-i18n="contact.faq5Q">What is the minimum stand size you work with?</span>
+          <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner" data-i18n="contact.faq5A">We work on stands from 9 sqm (3×3m) shell schemes all the way up to 500+ sqm double-deck island stands. There is no minimum — quality and attention to detail remain consistent at every scale.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+</main><!-- ===== /MAIN CONTENT (opened in header.php) ===== -->
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div>
+        <div class="footer-logo">
+          <img src="../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" width="612" height="408" style="height:36px;width:auto;display:block;filter:brightness(0) invert(1);">
+          <span class="footer-logo-text">Expo<span class="footer-logo-accent">Axis</span></span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">Your dedicated exhibition partner — from first concept to final installation, across Europe and beyond.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://wa.me/34643372885" class="social-btn wa-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+
+
+      </div>
+
+      <!-- Company links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.company">Company</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="about.html" data-i18n="footer.links.aboutUs">About Us</a></li>
+          <li><a class="footer-link" href="services.html" data-i18n="footer.links.ourServices">Our Services</a></li>
+          <li><a class="footer-link" href="portfolio.html" data-i18n="footer.links.portfolio">Portfolio</a></li>
+          <li><a class="footer-link" href="case-studies.html" data-i18n="footer.links.caseStudies">Case Studies</a></li>
+          <li><a class="footer-link" href="industries.html" data-i18n="footer.links.industries">Industries</a></li>
+          <li><a class="footer-link" href="blog/index.html" data-i18n="footer.links.insights">Insights</a></li>
+        </ul>
+      </div>
+
+      <!-- Services links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.services">Services</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="services.html#design" data-i18n="footer.links.customStandDesign">Custom Stand Design</a></li>
+          <li><a class="footer-link" href="services.html#modular" data-i18n="footer.links.modularBooths">Modular Booths</a></li>
+          <li><a class="footer-link" href="services.html#fabrication" data-i18n="footer.links.fabrication">Fabrication</a></li>
+          <li><a class="footer-link" href="services.html#installation" data-i18n="footer.links.installation">Installation</a></li>
+          <li><a class="footer-link" href="services.html#graphics" data-i18n="footer.links.graphicsBranding">Graphics &amp; Branding</a></li>
+          <li><a class="footer-link" href="services.html#logistics" data-i18n="footer.links.storageLogistics">Storage &amp; Logistics</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.getInTouch">Get in Touch</h3>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.phone">Phone</strong>
+            <a href="tel:+34643372885">+34 643 372 885</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.email">Email</strong>
+            <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.workingHours">Working Hours</strong>
+            <span data-i18n="footer.workingHoursValue">Mon–Fri 10am–6pm CET</span>
+          </div>
+        </div>
+
+        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:16px;">
+          <span data-i18n="common.requestQuote">Request Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-bottom-copy">
+        &copy; <span id="currentYear">2025</span> ExpoAxis. <span data-i18n="common.allRightsReserved">All Rights Reserved.</span>
+      </p>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="../policies/privacy-policy.html" data-i18n="common.privacyPolicy">Privacy Policy</a>
+        <a class="footer-bottom-link" href="../policies/terms.html" data-i18n="common.termsConditions">Terms &amp; Conditions</a>
+        <a class="footer-bottom-link" href="../policies/privacy-policy.html#cookies" data-i18n="common.cookiePolicy">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floating-btns" aria-label="Quick contact buttons">
+  <a href="tel:+34643372885"
+     class="float-btn float-phone"
+     aria-label="Call ExpoAxis">
+    <i class="fas fa-phone" aria-hidden="true"></i>
+  </a>
+  <a href="https://wa.me/34643372885"
+     class="float-btn float-whatsapp wa-link"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Message ExpoAxis on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" data-i18n-aria-label="common.backToTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- ===== COOKIE CONSENT ===== -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  <p><span data-i18n="cookie.text">We use cookies to improve your browsing experience. By continuing, you agree to our</span> <a href="../policies/privacy-policy.html" data-i18n="cookie.policyLink">Privacy Policy</a>.</p>
+  <button class="cookie-accept" onclick="acceptCookies()" data-i18n="cookie.acceptAll">Accept All</button>
+  <button class="cookie-decline" onclick="declineCookies()" data-i18n="cookie.decline">Decline</button>
+</div>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+<!-- Load order: utilities → navbar → animations → forms -->
+<script src="../js/i18n.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/animations.js"></script>
+<script src="../js/forms.js"></script>
+
+</body>
+</html>

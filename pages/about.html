@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== PRIMARY SEO ===== -->
+  <title data-i18n-title="about.pageTitle">About ExpoAxis — Our Story, Mission &amp; Team</title>
+  <meta name="description" data-i18n-meta-desc="about.metaDesc" content="Learn about ExpoAxis — Europe&#039;s premium exhibition stand builder. Our story, mission, expert team, and 5+ years of trade show fabrication expertise.">
+      <link rel="canonical" href="https://www.expoaxis.com/pages/about.html">
+
+  
+  <!-- ===== FAVICONS / PWA ===== -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon/favicon-16x16.png">
+  <link rel="shortcut icon" href="../assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- ===== FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <!-- ===== ICONS =====
+       Preload + onload swap keeps FA off the critical path.
+       window.load fallback applies the stylesheet if onload never fires
+       (blocked script, print-media trap). noscript covers no-JS. -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <script>
+  (function () {
+    var href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css';
+    function apply() {
+      if (document.querySelector('link[rel="stylesheet"][href="' + href + '"]')) return;
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = href;
+      document.head.appendChild(l);
+    }
+    var pre = document.querySelector('link[rel="preload"][as="style"][href="' + href + '"]');
+    if (pre) {
+      window.addEventListener('load', function () {
+        if (pre.rel !== 'stylesheet') apply();
+      });
+    }
+  })();
+  </script>
+
+  <!-- ===== STYLESHEETS (load order matters) ===== -->
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+
+  </head>
+
+<body>
+
+<!-- ===== SKIP LINK ===== -->
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar light-nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <a href="../index.html" class="nav-logo" aria-label="ExpoAxis home">
+      <img src="../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" class="nav-logo-img" width="612" height="408" style="height:36px;width:auto;display:block;">
+      <span class="nav-logo-text">Expo<span class="nav-logo-accent">Axis</span></span>
+    </a>
+
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="list">
+      <li><a class="nav-link" href="../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="nav-link" href="about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="nav-link" href="services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="nav-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="nav-link" href="industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="nav-link" href="blog/index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+
+    <!-- Nav right: CTA + hamburger + language switcher -->
+    <div class="nav-right">
+      <a href="contact.html" class="btn btn-primary btn-sm"><span data-i18n="nav.getFreeQuote">Get Free Quote</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-switcher-btn" id="langSwitcherBtn" data-i18n-aria-label="nav.selectLanguage" aria-label="Select language" aria-expanded="false" aria-haspopup="listbox">
+          <span class="lang-code" id="langCode">EN</span>
+          <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown" role="listbox">
+          <button class="lang-option active" data-lang="en" role="option" aria-selected="true">
+            <span>English</span>
+          </button>
+          <button class="lang-option" data-lang="es" role="option" aria-selected="false">
+            <span>Español</span>
+          </button>
+          <button class="lang-option" data-lang="de" role="option" aria-selected="false">
+            <span>Deutsch</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="sr-only" id="mobileClose" aria-label="Close menu">Close</button>
+  <nav aria-label="Mobile navigation">
+    <ul class="mobile-nav-links" role="list">
+      <li><a class="mobile-nav-link" href="../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="mobile-nav-link" href="about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="mobile-nav-link" href="services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="mobile-nav-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="mobile-nav-link" href="industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="mobile-nav-link" href="blog/index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+    <div class="mobile-cta">
+      <a href="contact.html" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+        <span data-i18n="nav.getFreeQuote">Get Free Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div class="mobile-lang-row">
+      <button class="mobile-lang-btn active" data-lang="en" onclick="I18n.switchTo('en')">EN</button>
+      <button class="mobile-lang-btn" data-lang="es" onclick="I18n.switchTo('es')">ES</button>
+      <button class="mobile-lang-btn" data-lang="de" onclick="I18n.switchTo('de')">DE</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ===== MAIN CONTENT (closed in footer.php) ===== -->
+<main id="main" tabindex="-1">
+
+
+<!-- ===== PAGE HERO ===== -->
+<section class="page-hero" aria-labelledby="about-hero-heading">
+  <div class="page-hero-pattern" aria-hidden="true"></div>
+  <div class="page-hero-glow"    aria-hidden="true"></div>
+
+  <div class="container page-hero-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <span class="breadcrumb-item"><a href="../index.html" data-i18n="breadcrumb.home">Home</a></span>
+      <span class="breadcrumb-sep" aria-hidden="true"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item active" aria-current="page" data-i18n="breadcrumb.about">About</span>
+    </nav>
+
+    <div class="section-label light hero-badge-anim" data-i18n="about.heroLabel">Based in Barcelona. Built for the World.</div>
+    <h1 class="section-title light hero-title-anim" id="about-hero-heading" style="font-size:clamp(2rem,4.5vw,3.2rem);">
+      <span data-i18n-html="about.heroTitle">Premium Exhibition Stands,<br>Delivered Worldwide.</span>
+    </h1>
+    <p class="section-subtitle light hero-sub-anim" style="margin-top:16px;max-width:560px;">
+      <span data-i18n="about.heroSubtitle">We design, fabricate, and install high-impact exhibition stands for brands competing on the world stage — from Barcelona to Dubai, Frankfurt to Toronto.</span>
+    </p>
+  </div>
+</section>
+
+
+<!-- ===== COMPANY STORY ===== -->
+<section style="background:var(--bg-primary);" aria-labelledby="story-heading">
+  <div class="container">
+    <div class="about-two-col">
+
+      <div class="reveal-left">
+        <picture>
+          <source srcset="../assets/images/sections/workshop.webp" type="image/webp">
+          <img src="../assets/images/sections/workshop.jpg" alt="ExpoAxis fabrication workshop" width="1280" height="543" loading="lazy" style="width:100%;height:480px;object-fit:cover;border-radius:var(--radius-2xl);">
+        </picture>
+      </div>
+
+      <div class="reveal-right">
+        <div class="section-label" data-i18n="about.storyLabel">Who We Are</div>
+        <h2 class="section-title" id="story-heading" data-i18n="about.storyTitle">Leading Exhibition Stand Builder Based in Barcelona, Working Worldwide.</h2>
+        <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:20px;" data-i18n="about.storyP1">
+          ExpoAxis is a premium exhibition stand builder headquartered in Barcelona, designing and delivering creative, high-quality stands for clients across the globe. We help brands stand out on the international stage — from Europe's biggest trade fairs to events in Dubai, Canada, and beyond.
+        </p>
+        <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:32px;" data-i18n="about.storyP2">
+          Our end-to-end service covers everything from concept development and photorealistic 3D design to in-house fabrication, on-site installation, and post-show logistics — all managed by a single dedicated project manager from first brief to final dismantling.
+        </p>
+
+        <!-- Stats row -->
+        <div class="about-stats-row">
+          <div class="about-stat-tile">
+            <div class="about-stat-num"><span data-count="500" data-suffix="+">500+</span></div>
+            <div class="about-stat-label" data-i18n="about.statLabel2">Stands Built</div>
+          </div>
+          <div class="about-stat-tile">
+            <div class="about-stat-num"><span data-count="8" data-suffix="+">8+</span></div>
+            <div class="about-stat-label" data-i18n="about.statLabel3">Countries</div>
+          </div>
+          <div class="about-stat-tile">
+            <div class="about-stat-num"><span data-count="95" data-suffix="%">95%</span></div>
+            <div class="about-stat-label" data-i18n="about.statLabel4">Client Retention</div>
+          </div>
+        </div>
+
+        <a href="contact.html" class="btn btn-primary">
+          <span data-i18n="common.startYourProject">Start Your Project</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== MISSION & VALUES ===== -->
+<section style="background:var(--bg-surface);" aria-labelledby="values-heading">
+  <div class="container">
+
+    <div class="section-header-center reveal">
+      <div class="section-label" data-i18n="about.valuesLabel">What Drives Us</div>
+      <h2 class="section-title" id="values-heading" data-i18n="about.valuesTitle">Our Mission & Core Values</h2>
+      <p class="section-subtitle" data-i18n="about.valuesSubtitle">Every decision we make — from design to delivery — is guided by these principles.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal stagger-1">
+        <div class="service-icon"><i class="fas fa-bullseye" aria-hidden="true"></i></div>
+        <h3 class="service-card-title" data-i18n="about.value1Title">Results-Focused Design</h3>
+        <p class="service-card-text" data-i18n="about.value1Text">We design stands to attract visitors, generate conversations, and support your sales team's goals — not just to look impressive in renders.</p>
+      </div>
+      <div class="service-card reveal stagger-2">
+        <div class="service-icon"><i class="fas fa-medal" aria-hidden="true"></i></div>
+        <h3 class="service-card-title" data-i18n="about.value2Title">Uncompromising Quality</h3>
+        <p class="service-card-text" data-i18n="about.value2Text">From raw material selection to finishing touches, every component is held to the standards of a premium European fabricator.</p>
+      </div>
+      <div class="service-card reveal stagger-3">
+        <div class="service-icon"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+        <h3 class="service-card-title" data-i18n="about.value3Title">Partnership Mindset</h3>
+        <p class="service-card-text" data-i18n="about.value3Text">98% of our clients return for their next show. We earn repeat business by being a reliable, honest partner — not just a contractor.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===== TEAM SECTION (hidden — uncomment to show) ===== -->
+
+
+<!-- ===== CTA ===== -->
+<section class="cta-section" aria-labelledby="about-cta-heading">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <div class="container">
+    <div class="cta-content reveal">
+      <div class="cta-text">
+        <p class="section-label light" data-i18n="about.ctaLabel">Let's Work Together</p>
+        <h2 class="cta-title" id="about-cta-heading" data-i18n-html="about.ctaTitle">Ready to Build Your Next<br><span class="highlight">Exhibition Stand?</span></h2>
+        <p class="cta-subtitle" data-i18n="about.ctaSubtitle">Get a free consultation and 3D concept within 48 hours.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-primary btn-lg">
+          <span data-i18n="common.getFreeQuote">Get Free Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+        <a href="portfolio.html" class="btn btn-outline-white btn-lg" data-i18n="common.viewPortfolio">View Portfolio</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+</main><!-- ===== /MAIN CONTENT (opened in header.php) ===== -->
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div>
+        <div class="footer-logo">
+          <img src="../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" width="612" height="408" style="height:36px;width:auto;display:block;filter:brightness(0) invert(1);">
+          <span class="footer-logo-text">Expo<span class="footer-logo-accent">Axis</span></span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">Your dedicated exhibition partner — from first concept to final installation, across Europe and beyond.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://wa.me/34643372885" class="social-btn wa-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+
+
+      </div>
+
+      <!-- Company links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.company">Company</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="about.html" data-i18n="footer.links.aboutUs">About Us</a></li>
+          <li><a class="footer-link" href="services.html" data-i18n="footer.links.ourServices">Our Services</a></li>
+          <li><a class="footer-link" href="portfolio.html" data-i18n="footer.links.portfolio">Portfolio</a></li>
+          <li><a class="footer-link" href="case-studies.html" data-i18n="footer.links.caseStudies">Case Studies</a></li>
+          <li><a class="footer-link" href="industries.html" data-i18n="footer.links.industries">Industries</a></li>
+          <li><a class="footer-link" href="blog/index.html" data-i18n="footer.links.insights">Insights</a></li>
+        </ul>
+      </div>
+
+      <!-- Services links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.services">Services</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="services.html#design" data-i18n="footer.links.customStandDesign">Custom Stand Design</a></li>
+          <li><a class="footer-link" href="services.html#modular" data-i18n="footer.links.modularBooths">Modular Booths</a></li>
+          <li><a class="footer-link" href="services.html#fabrication" data-i18n="footer.links.fabrication">Fabrication</a></li>
+          <li><a class="footer-link" href="services.html#installation" data-i18n="footer.links.installation">Installation</a></li>
+          <li><a class="footer-link" href="services.html#graphics" data-i18n="footer.links.graphicsBranding">Graphics &amp; Branding</a></li>
+          <li><a class="footer-link" href="services.html#logistics" data-i18n="footer.links.storageLogistics">Storage &amp; Logistics</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.getInTouch">Get in Touch</h3>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.phone">Phone</strong>
+            <a href="tel:+34643372885">+34 643 372 885</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.email">Email</strong>
+            <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.workingHours">Working Hours</strong>
+            <span data-i18n="footer.workingHoursValue">Mon–Fri 10am–6pm CET</span>
+          </div>
+        </div>
+
+        <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:16px;">
+          <span data-i18n="common.requestQuote">Request Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-bottom-copy">
+        &copy; <span id="currentYear">2025</span> ExpoAxis. <span data-i18n="common.allRightsReserved">All Rights Reserved.</span>
+      </p>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="../policies/privacy-policy.html" data-i18n="common.privacyPolicy">Privacy Policy</a>
+        <a class="footer-bottom-link" href="../policies/terms.html" data-i18n="common.termsConditions">Terms &amp; Conditions</a>
+        <a class="footer-bottom-link" href="../policies/privacy-policy.html#cookies" data-i18n="common.cookiePolicy">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floating-btns" aria-label="Quick contact buttons">
+  <a href="tel:+34643372885"
+     class="float-btn float-phone"
+     aria-label="Call ExpoAxis">
+    <i class="fas fa-phone" aria-hidden="true"></i>
+  </a>
+  <a href="https://wa.me/34643372885"
+     class="float-btn float-whatsapp wa-link"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Message ExpoAxis on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" data-i18n-aria-label="common.backToTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- ===== COOKIE CONSENT ===== -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  <p><span data-i18n="cookie.text">We use cookies to improve your browsing experience. By continuing, you agree to our</span> <a href="../policies/privacy-policy.html" data-i18n="cookie.policyLink">Privacy Policy</a>.</p>
+  <button class="cookie-accept" onclick="acceptCookies()" data-i18n="cookie.acceptAll">Accept All</button>
+  <button class="cookie-decline" onclick="declineCookies()" data-i18n="cookie.decline">Decline</button>
+</div>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+<!-- Load order: utilities → navbar → animations → forms -->
+<script src="../js/i18n.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/animations.js"></script>
+<script src="../js/forms.js"></script>
+
+</body>
+</html>

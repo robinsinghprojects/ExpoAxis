@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== PRIMARY SEO ===== -->
+  <title>Privacy Policy — ExpoAxis</title>
+  <meta name="description" content="ExpoAxis Privacy Policy — how we collect, use, and protect your personal data in compliance with GDPR.">
+      <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://www.expoaxis.com/policies/privacy-policy.html">
+
+  
+  <!-- ===== FAVICONS / PWA ===== -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon/favicon-16x16.png">
+  <link rel="shortcut icon" href="../assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- ===== FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <!-- ===== ICONS =====
+       Preload + onload swap keeps FA off the critical path.
+       window.load fallback applies the stylesheet if onload never fires
+       (blocked script, print-media trap). noscript covers no-JS. -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <script>
+  (function () {
+    var href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css';
+    function apply() {
+      if (document.querySelector('link[rel="stylesheet"][href="' + href + '"]')) return;
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = href;
+      document.head.appendChild(l);
+    }
+    var pre = document.querySelector('link[rel="preload"][as="style"][href="' + href + '"]');
+    if (pre) {
+      window.addEventListener('load', function () {
+        if (pre.rel !== 'stylesheet') apply();
+      });
+    }
+  })();
+  </script>
+
+  <!-- ===== STYLESHEETS (load order matters) ===== -->
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+
+  <style>
+    .legal-body {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 72px 0 80px;
+    }
+    .legal-body h2 {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 40px 0 10px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-light);
+    }
+    .legal-body h2:first-of-type { border-top: none; margin-top: 12px; }
+    .legal-body h2[id] { scroll-margin-top: 96px; }
+    .legal-body p, .legal-body li {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 12px;
+    }
+    .legal-body ul { padding-left: 20px; margin-bottom: 16px; }
+    .legal-body ul li { margin-bottom: 6px; }
+    .legal-body a { color: var(--orange); text-decoration: underline; }
+    .legal-body strong { color: var(--text-primary); font-weight: 600; }
+    .legal-meta {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+      padding: 16px 20px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      font-size: 0.83rem;
+      color: var(--text-tertiary);
+    }
+    .legal-meta span i { margin-right: 6px; color: var(--orange); }
+  </style>  </head>
+
+<body>
+
+<!-- ===== SKIP LINK ===== -->
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar light-nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <a href="../index.html" class="nav-logo" aria-label="ExpoAxis home">
+      <img src="../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" class="nav-logo-img" width="612" height="408" style="height:36px;width:auto;display:block;">
+      <span class="nav-logo-text">Expo<span class="nav-logo-accent">Axis</span></span>
+    </a>
+
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="list">
+      <li><a class="nav-link" href="../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="nav-link" href="../pages/about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="nav-link" href="../pages/services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="nav-link" href="../pages/portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="nav-link" href="../pages/industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="nav-link" href="../pages/blog/index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+
+    <!-- Nav right: CTA + hamburger + language switcher -->
+    <div class="nav-right">
+      <a href="../pages/contact.html" class="btn btn-primary btn-sm"><span data-i18n="nav.getFreeQuote">Get Free Quote</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-switcher-btn" id="langSwitcherBtn" data-i18n-aria-label="nav.selectLanguage" aria-label="Select language" aria-expanded="false" aria-haspopup="listbox">
+          <span class="lang-code" id="langCode">EN</span>
+          <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown" role="listbox">
+          <button class="lang-option active" data-lang="en" role="option" aria-selected="true">
+            <span>English</span>
+          </button>
+          <button class="lang-option" data-lang="es" role="option" aria-selected="false">
+            <span>Español</span>
+          </button>
+          <button class="lang-option" data-lang="de" role="option" aria-selected="false">
+            <span>Deutsch</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="sr-only" id="mobileClose" aria-label="Close menu">Close</button>
+  <nav aria-label="Mobile navigation">
+    <ul class="mobile-nav-links" role="list">
+      <li><a class="mobile-nav-link" href="../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="mobile-nav-link" href="../pages/about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="mobile-nav-link" href="../pages/services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="mobile-nav-link" href="../pages/portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="mobile-nav-link" href="../pages/industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="mobile-nav-link" href="../pages/blog/index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+    <div class="mobile-cta">
+      <a href="../pages/contact.html" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+        <span data-i18n="nav.getFreeQuote">Get Free Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div class="mobile-lang-row">
+      <button class="mobile-lang-btn active" data-lang="en" onclick="I18n.switchTo('en')">EN</button>
+      <button class="mobile-lang-btn" data-lang="es" onclick="I18n.switchTo('es')">ES</button>
+      <button class="mobile-lang-btn" data-lang="de" onclick="I18n.switchTo('de')">DE</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ===== MAIN CONTENT (closed in footer.php) ===== -->
+<main id="main" tabindex="-1">
+
+
+<!-- ===== PAGE HERO ===== -->
+<section class="page-hero" style="padding-bottom:48px;">
+  <div class="page-hero-pattern" aria-hidden="true"></div>
+  <div class="page-hero-glow" aria-hidden="true"></div>
+  <div class="container page-hero-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <span class="breadcrumb-item"><a href="../index.html" data-i18n="breadcrumb.home">Home</a></span>
+      <span class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item active">Privacy Policy</span>
+    </nav>
+    <div class="section-label light">Legal</div>
+    <h1 class="section-title light" style="font-size:clamp(1.8rem,4vw,2.8rem);">Privacy Policy</h1>
+    <p class="section-subtitle light" style="margin-top:12px;max-width:520px;">
+      How ExpoAxis collects, uses, and protects your personal data.
+    </p>
+  </div>
+</section>
+
+
+<!-- ===== CONTENT ===== -->
+<section style="background:var(--bg-primary);">
+  <div class="container">
+    <div class="legal-body">
+
+      <div class="legal-meta">
+        <span><i class="fas fa-calendar"></i> Last updated: May 2025</span>
+        <span><i class="fas fa-globe"></i> Applies to: www.expoaxis.com</span>
+        <span><i class="fas fa-shield-halved"></i> Jurisdiction: EU / GDPR</span>
+      </div>
+
+      <p>This Privacy Policy explains what personal data ExpoAxis collects from visitors to <strong>www.expoaxis.com</strong>, how that data is used, who it may be shared with, and what rights you have under the General Data Protection Regulation (GDPR) and applicable German data protection law.</p>
+      <p>Please read this policy carefully before submitting any personal information through our website. By using this site you acknowledge that you have read this policy.</p>
+
+
+      <h2>1. Who We Are (Data Controller)</h2>
+      <p><strong>ExpoAxis</strong> is the data controller responsible for personal data collected through this website.</p>
+      <ul>
+        <li><strong>Company:</strong> ExpoAxis</li>
+        <li><strong>Website:</strong> www.expoaxis.com</li>
+        <li><strong>Email:</strong> <a href="mailto:info@expoaxis.com">info@expoaxis.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+34643372885">+34 643 372 885</a></li>
+      </ul>
+      <p>For all privacy-related enquiries or to exercise your data rights, contact us at <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>.</p>
+
+
+      <h2>2. What Personal Data We Collect</h2>
+      <p>We only collect data that you actively provide to us. We do not use tracking pixels, behavioural advertising, or third-party analytics that collect personal data.</p>
+      <p><strong>Contact / Enquiry Form</strong> — when you submit a quote request or enquiry we collect:</p>
+      <ul>
+        <li>Full name (required)</li>
+        <li>Email address (required)</li>
+        <li>Company name (optional)</li>
+        <li>Phone number (optional)</li>
+        <li>Exhibition / show name (required)</li>
+        <li>Stand size (optional)</li>
+        <li>Project details / message (required)</li>
+        <li>Date and time of submission</li>
+      </ul>
+      <p><strong>Technical data automatically collected by your browser:</strong></p>
+      <ul>
+        <li>IP address (processed by our form processor; not retained by us long-term)</li>
+        <li>Browser type and version (via browser User-Agent headers)</li>
+      </ul>
+      <p>We do <strong>not</strong> collect sensitive personal data (health data, financial data, political opinions, etc.).</p>
+
+
+      <h2>3. How We Use Your Data</h2>
+      <p>We use your personal data only for the purposes for which it was collected:</p>
+      <ul>
+        <li><strong>To respond to your enquiry</strong> — we use your name, email, and project details to prepare and send a personalised quote, 3D concept, or other response.</li>
+        <li><strong>To manage our client relationship</strong> — if you proceed with a project, your data is used for project coordination, invoicing, and delivery.</li>
+        <li><strong>To improve our service</strong> — aggregate, anonymised feedback may inform how we structure our services. No personal data is used for this purpose.</li>
+      </ul>
+      <p>We do <strong>not</strong> use your data for automated profiling, sell it to third parties, or use it for unsolicited marketing without your separate consent.</p>
+
+
+      <h2>4. Legal Basis for Processing (GDPR Article 6)</h2>
+      <ul>
+        <li><strong>Consent (Art. 6(1)(a))</strong> — when you tick the consent checkbox on the contact form, you give us explicit permission to process your enquiry data.</li>
+        <li><strong>Legitimate interest (Art. 6(1)(f))</strong> — after consent is given, we have a legitimate interest in retaining correspondence related to a potential or active business relationship.</li>
+        <li><strong>Contract performance (Art. 6(1)(b))</strong> — once a project contract is in place, processing your data is necessary to fulfil that contract.</li>
+      </ul>
+      <p>You may withdraw your consent at any time by emailing <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>. Withdrawal does not affect the lawfulness of processing before withdrawal.</p>
+
+
+      <h2>5. Third-Party Services and Data Processors</h2>
+      <p>We use the following third-party services that may process your personal data on our behalf. All are bound by data processing agreements and operate under appropriate safeguards:</p>
+
+      <p><strong>Contact form emails</strong><br>
+      The contact form opens your default email application and fills in the enquiry details. The website does not send the form data to a form-processing service. You choose whether to send the email; once sent, it is handled by the email providers involved and received by ExpoAxis.</p>
+
+      <p><strong>Google Fonts</strong><br>
+      Our website loads typefaces from Google Fonts (<a href="https://fonts.google.com" target="_blank" rel="noopener">fonts.google.com</a>). This causes your browser to make a connection to Google's servers, which may log your IP address. Google operates under the EU–US Data Privacy Framework. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+      <p><strong>Font Awesome (CDN icon library)</strong><br>
+      Icons on this site are loaded from the Cloudflare CDN. Your browser connects to Cloudflare servers which may log IP addresses for security and performance purposes. See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's Privacy Policy</a>.</p>
+
+      <p>We do not use Google Analytics, Facebook Pixel, or any other behavioural tracking services.</p>
+
+
+      <h2 id="cookies">6. Cookies</h2>
+      <p>This Cookie Policy explains how <strong>ExpoAxis</strong> (<a href="https://www.expoaxis.com/index.html">www.expoaxis.com</a>) uses cookies and similar browser storage. It applies to visitors of this marketing website.</p>
+      <p>This website uses <strong>no tracking or advertising cookies</strong>. We do not use Google Analytics, advertising pixels, or other tools that set analytics or marketing cookies.</p>
+      <p><strong>Necessary / functional storage</strong> — the only browser storage we use is:</p>
+      <ul>
+        <li><strong>Cookie consent preference</strong> — stored in <code>localStorage</code> under the key <code>expoaxis-cookies</code> to remember whether you have accepted or declined our cookie notice. This contains no personal data and is required so we do not show the banner on every visit.</li>
+        <li><strong>Language preference</strong> — if you change language on the site, your choice may be stored locally so the site can open in that language next time.</li>
+      </ul>
+      <p><strong>Analytics and marketing cookies</strong> — we do not set these. If that changes, we will update this section and, where required, ask for consent first.</p>
+      <p>No cookies are set before you interact with the cookie consent banner. You can decline via the banner, or clear this preference at any time by clearing your browser's site data for expoaxis.com.</p>
+      <p><strong>How to control cookies:</strong> most browsers let you block or delete cookies and site data in their settings. Guidance is available from your browser vendor (for example Chrome, Firefox, Safari, or Edge). Blocking all storage may reset your consent and language choices on your next visit.</p>
+      <p>Questions about cookies: <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>.</p>
+
+
+      <h2>7. Data Retention</h2>
+      <ul>
+        <li><strong>Enquiries that do not result in a project</strong> — retained for up to 12 months to allow us to follow up if requested, then securely deleted.</li>
+        <li><strong>Project correspondence and contracts</strong> — retained for 10 years in accordance with German commercial law (§ 257 HGB) and tax regulations.</li>
+      </ul>
+
+
+      <h2>8. Data Security</h2>
+      <p>All data submitted through our contact form is transmitted over an encrypted HTTPS connection. Our email systems are protected by industry-standard security measures. Access to customer data is restricted to authorised ExpoAxis staff involved in the relevant project.</p>
+      <p>No method of transmission over the internet is 100% secure. In the unlikely event of a data breach that poses a risk to your rights, we will notify the relevant supervisory authority within 72 hours and inform affected individuals without undue delay.</p>
+
+
+      <h2>9. International Data Transfers</h2>
+      <p>ExpoAxis is based in Germany and primarily processes data within the European Economic Area (EEA). Where data is transferred outside the EEA (e.g. via Google Fonts CDN nodes), appropriate safeguards are in place, including Standard Contractual Clauses (SCCs) or adequacy decisions recognised by the European Commission.</p>
+
+
+      <h2>10. Your Rights Under GDPR</h2>
+      <p>As a data subject in the EU/EEA, you have the following rights:</p>
+      <ul>
+        <li><strong>Right of access (Art. 15)</strong> — request a copy of the personal data we hold about you.</li>
+        <li><strong>Right to rectification (Art. 16)</strong> — ask us to correct inaccurate or incomplete data.</li>
+        <li><strong>Right to erasure (Art. 17)</strong> — request deletion of your data ("right to be forgotten"), subject to legal retention obligations.</li>
+        <li><strong>Right to restriction of processing (Art. 18)</strong> — ask us to restrict processing in certain circumstances.</li>
+        <li><strong>Right to data portability (Art. 20)</strong> — receive your data in a structured, commonly used format.</li>
+        <li><strong>Right to object (Art. 21)</strong> — object to processing based on legitimate interests.</li>
+        <li><strong>Right to withdraw consent</strong> — withdraw consent at any time without affecting prior processing.</li>
+      </ul>
+      <p>To exercise any of these rights, email <a href="mailto:info@expoaxis.com">info@expoaxis.com</a> with the subject line <em>"Data Rights Request"</em>. We will respond within 30 days.</p>
+
+
+      <h2>11. Right to Lodge a Complaint</h2>
+      <p>If you believe your data has been processed unlawfully, you have the right to lodge a complaint with the competent data protection supervisory authority. In Germany, the lead authority is:</p>
+      <ul>
+        <li><strong>Der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI)</strong></li>
+        <li>Website: <a href="https://www.bfdi.bund.de" target="_blank" rel="noopener">www.bfdi.bund.de</a></li>
+      </ul>
+      <p>You may also contact the data protection authority in your own EU member state.</p>
+
+
+      <h2>12. Children's Privacy</h2>
+      <p>Our website and services are directed at business professionals and are not intended for individuals under the age of 16. We do not knowingly collect personal data from children. If you believe a child has submitted data through our site, please contact us immediately.</p>
+
+
+      <h2>13. Links to Third-Party Websites</h2>
+      <p>Our website may contain links to external sites (e.g. trade fair websites, partner organisations). We are not responsible for the privacy practices of those sites and recommend reviewing their privacy policies before submitting any personal data.</p>
+
+
+      <h2>14. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in our practices or applicable law. The "Last updated" date at the top of this page will be revised accordingly. We encourage you to review this page periodically. Continued use of the website after any change constitutes acceptance of the updated policy.</p>
+
+
+      <h2>15. Contact Us</h2>
+      <p>For any questions about this Privacy Policy or to exercise your data rights:</p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:info@expoaxis.com">info@expoaxis.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+34643372885">+34 643 372 885</a></li>
+        <li><strong>Website:</strong> <a href="../pages/contact.html">Contact form</a></li>
+      </ul>
+
+    </div>
+  </div>
+</section>
+
+
+
+</main><!-- ===== /MAIN CONTENT (opened in header.php) ===== -->
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div>
+        <div class="footer-logo">
+          <img src="../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" width="612" height="408" style="height:36px;width:auto;display:block;filter:brightness(0) invert(1);">
+          <span class="footer-logo-text">Expo<span class="footer-logo-accent">Axis</span></span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">Your dedicated exhibition partner — from first concept to final installation, across Europe and beyond.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://wa.me/34643372885" class="social-btn wa-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+
+
+      </div>
+
+      <!-- Company links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.company">Company</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../pages/about.html" data-i18n="footer.links.aboutUs">About Us</a></li>
+          <li><a class="footer-link" href="../pages/services.html" data-i18n="footer.links.ourServices">Our Services</a></li>
+          <li><a class="footer-link" href="../pages/portfolio.html" data-i18n="footer.links.portfolio">Portfolio</a></li>
+          <li><a class="footer-link" href="../pages/case-studies.html" data-i18n="footer.links.caseStudies">Case Studies</a></li>
+          <li><a class="footer-link" href="../pages/industries.html" data-i18n="footer.links.industries">Industries</a></li>
+          <li><a class="footer-link" href="../pages/blog/index.html" data-i18n="footer.links.insights">Insights</a></li>
+        </ul>
+      </div>
+
+      <!-- Services links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.services">Services</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../pages/services.html#design" data-i18n="footer.links.customStandDesign">Custom Stand Design</a></li>
+          <li><a class="footer-link" href="../pages/services.html#modular" data-i18n="footer.links.modularBooths">Modular Booths</a></li>
+          <li><a class="footer-link" href="../pages/services.html#fabrication" data-i18n="footer.links.fabrication">Fabrication</a></li>
+          <li><a class="footer-link" href="../pages/services.html#installation" data-i18n="footer.links.installation">Installation</a></li>
+          <li><a class="footer-link" href="../pages/services.html#graphics" data-i18n="footer.links.graphicsBranding">Graphics &amp; Branding</a></li>
+          <li><a class="footer-link" href="../pages/services.html#logistics" data-i18n="footer.links.storageLogistics">Storage &amp; Logistics</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.getInTouch">Get in Touch</h3>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.phone">Phone</strong>
+            <a href="tel:+34643372885">+34 643 372 885</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.email">Email</strong>
+            <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.workingHours">Working Hours</strong>
+            <span data-i18n="footer.workingHoursValue">Mon–Fri 10am–6pm CET</span>
+          </div>
+        </div>
+
+        <a href="../pages/contact.html" class="btn btn-primary btn-sm" style="margin-top:16px;">
+          <span data-i18n="common.requestQuote">Request Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-bottom-copy">
+        &copy; <span id="currentYear">2025</span> ExpoAxis. <span data-i18n="common.allRightsReserved">All Rights Reserved.</span>
+      </p>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="privacy-policy.html" data-i18n="common.privacyPolicy">Privacy Policy</a>
+        <a class="footer-bottom-link" href="terms.html" data-i18n="common.termsConditions">Terms &amp; Conditions</a>
+        <a class="footer-bottom-link" href="privacy-policy.html#cookies" data-i18n="common.cookiePolicy">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floating-btns" aria-label="Quick contact buttons">
+  <a href="tel:+34643372885"
+     class="float-btn float-phone"
+     aria-label="Call ExpoAxis">
+    <i class="fas fa-phone" aria-hidden="true"></i>
+  </a>
+  <a href="https://wa.me/34643372885"
+     class="float-btn float-whatsapp wa-link"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Message ExpoAxis on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" data-i18n-aria-label="common.backToTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- ===== COOKIE CONSENT ===== -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  <p><span data-i18n="cookie.text">We use cookies to improve your browsing experience. By continuing, you agree to our</span> <a href="privacy-policy.html" data-i18n="cookie.policyLink">Privacy Policy</a>.</p>
+  <button class="cookie-accept" onclick="acceptCookies()" data-i18n="cookie.acceptAll">Accept All</button>
+  <button class="cookie-decline" onclick="declineCookies()" data-i18n="cookie.decline">Decline</button>
+</div>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+<!-- Load order: utilities → navbar → animations → forms -->
+<script src="../js/i18n.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/navbar.js"></script>
+<script src="../js/animations.js"></script>
+<script src="../js/forms.js"></script>
+
+</body>
+</html>

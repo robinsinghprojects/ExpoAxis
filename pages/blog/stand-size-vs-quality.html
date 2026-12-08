@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== PRIMARY SEO ===== -->
+  <title>Stand Size vs. Stand Quality: Where to Spend Your Exhibition Budget — ExpoAxis</title>
+  <meta name="description" content="Should you go bigger or better? How to allocate your exhibition stand budget between floor space and build quality to maximise ROI.">
+      <link rel="canonical" href="https://www.expoaxis.com/pages/blog/stand-size-vs-quality.html">
+
+  
+  <!-- ===== FAVICONS / PWA ===== -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon/favicon-16x16.png">
+  <link rel="shortcut icon" href="../../assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../../assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- ===== FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <!-- ===== ICONS =====
+       Preload + onload swap keeps FA off the critical path.
+       window.load fallback applies the stylesheet if onload never fires
+       (blocked script, print-media trap). noscript covers no-JS. -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <script>
+  (function () {
+    var href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css';
+    function apply() {
+      if (document.querySelector('link[rel="stylesheet"][href="' + href + '"]')) return;
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = href;
+      document.head.appendChild(l);
+    }
+    var pre = document.querySelector('link[rel="preload"][as="style"][href="' + href + '"]');
+    if (pre) {
+      window.addEventListener('load', function () {
+        if (pre.rel !== 'stylesheet') apply();
+      });
+    }
+  })();
+  </script>
+
+  <!-- ===== STYLESHEETS (load order matters) ===== -->
+  <link rel="stylesheet" href="../../css/main.css">
+  <link rel="stylesheet" href="../../css/animations.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+
+  </head>
+<body>
+
+<!-- ===== SKIP LINK ===== -->
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar light-nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <a href="../../index.html" class="nav-logo" aria-label="ExpoAxis home">
+      <img src="../../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" class="nav-logo-img" width="612" height="408" style="height:36px;width:auto;display:block;">
+      <span class="nav-logo-text">Expo<span class="nav-logo-accent">Axis</span></span>
+    </a>
+
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="list">
+      <li><a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="nav-link" href="../about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="nav-link" href="../services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="nav-link" href="../portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="nav-link" href="../industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="nav-link" href="index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+
+    <!-- Nav right: CTA + hamburger + language switcher -->
+    <div class="nav-right">
+      <a href="../contact.html" class="btn btn-primary btn-sm"><span data-i18n="nav.getFreeQuote">Get Free Quote</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-switcher-btn" id="langSwitcherBtn" data-i18n-aria-label="nav.selectLanguage" aria-label="Select language" aria-expanded="false" aria-haspopup="listbox">
+          <span class="lang-code" id="langCode">EN</span>
+          <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown" role="listbox">
+          <button class="lang-option active" data-lang="en" role="option" aria-selected="true">
+            <span>English</span>
+          </button>
+          <button class="lang-option" data-lang="es" role="option" aria-selected="false">
+            <span>Español</span>
+          </button>
+          <button class="lang-option" data-lang="de" role="option" aria-selected="false">
+            <span>Deutsch</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="sr-only" id="mobileClose" aria-label="Close menu">Close</button>
+  <nav aria-label="Mobile navigation">
+    <ul class="mobile-nav-links" role="list">
+      <li><a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="mobile-nav-link" href="../about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="mobile-nav-link" href="../services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="mobile-nav-link" href="../portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="mobile-nav-link" href="../industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="mobile-nav-link" href="index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+    <div class="mobile-cta">
+      <a href="../contact.html" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+        <span data-i18n="nav.getFreeQuote">Get Free Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div class="mobile-lang-row">
+      <button class="mobile-lang-btn active" data-lang="en" onclick="I18n.switchTo('en')">EN</button>
+      <button class="mobile-lang-btn" data-lang="es" onclick="I18n.switchTo('es')">ES</button>
+      <button class="mobile-lang-btn" data-lang="de" onclick="I18n.switchTo('de')">DE</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ===== MAIN CONTENT (closed in footer.php) ===== -->
+<main id="main" tabindex="-1">
+
+
+<section class="page-hero" aria-labelledby="article-heading">
+  <div class="page-hero-pattern" aria-hidden="true"></div>
+  <div class="page-hero-glow" aria-hidden="true"></div>
+  <div class="container page-hero-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <span class="breadcrumb-item"><a href="../../index.html">Home</a></span>
+      <span class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item"><a href="index.html">Insights</a></span>
+      <span class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item active">Size vs Quality</span>
+    </nav>
+    <div class="section-label light">Budget Strategy</div>
+    <h1 class="section-title light hero-title-anim" id="article-heading" style="font-size:clamp(1.8rem,4vw,2.8rem);max-width:760px;">
+      Stand Size vs. Stand Quality: Where to Spend Your Exhibition Budget
+    </h1>
+    <p class="section-subtitle light" style="margin-top:16px;max-width:600px;">
+      The most common budget mistake in exhibition planning is not overspending — it is misallocating. Here is how to decide where your money should go.
+    </p>
+    <div style="margin-top:20px;font-size:0.85rem;color:rgba(255,255,255,0.55);">
+      <i class="far fa-calendar"></i> May 2026 &nbsp;·&nbsp; <i class="far fa-clock"></i> 6 min read
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-primary);">
+  <div class="container-sm" style="max-width:760px;">
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+    <div class="reveal" style="color:var(--text-secondary);line-height:1.9;font-size:1.02rem;">
+      <p>When exhibitors hit a budget constraint, the instinct is usually to reduce floor space rather than reduce build quality. This is often the wrong trade-off. A beautifully designed 24 sqm stand consistently outperforms a mediocre 48 sqm stand on every metric that matters — lead quality, visitor dwell time, brand perception, and conversion rate.</p>
+      <p>In 2026, as shows become more competitive and every stand investment comes under greater commercial scrutiny, getting this allocation right is more important than ever. This article gives you the framework for making this decision correctly.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">What Floor Space Actually Buys You</h2>
+      <p>More floor space gives you three things: more physical room for people, products, and demonstrations; greater visual presence on the show floor; and the ability to qualify for a corner or island position. It does not, by itself, make visitors stop, engage, or remember you.</p>
+      <p>At most trade shows, 80% of visitors decide whether to enter a stand within three seconds of walking past it. That decision is driven almost entirely by visual impact — lighting, structure, brand clarity — not by the number of square metres you have booked.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">What Build Quality Actually Buys You</h2>
+      <p>Premium build quality — good materials, considered lighting, strong graphics, well-designed meeting spaces — buys you credibility before anyone has spoken to you. In B2B markets, where purchasing decisions involve trust and risk assessment, the physical quality of your stand communicates directly about the quality of your product or service.</p>
+      <p>A stand that looks cheap signals that your company cuts corners. A stand that looks premium signals the opposite. This effect is immediate, unconscious, and powerful.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">The Decision Framework</h2>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">If your goal is high-volume lead generation</h3>
+      <p>Prioritise floor space and open layouts. More open space means more people can physically enter the stand simultaneously. Combined with a strong perimeter presence, a larger footprint will deliver more total conversations.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">If your goal is high-value, qualified conversations</h3>
+      <p>Prioritise quality over size. A smaller stand with a private meeting area, premium materials, and focused messaging will generate better conversations than a larger stand with poor lighting and generic graphics. Your sales team will close more from 15 good conversations than 60 mediocre ones.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">If your goal is brand positioning</h3>
+      <p>Quality wins without question. The stands that define how a company is perceived — in technology, luxury, financial services, professional services — are defined by the quality and distinctiveness of their design, not their footprint.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">The Numbers Behind the Decision</h2>
+      <p>To make this concrete: if you have €40,000 for a stand at a major European show, your options might include a 48 sqm inline stand at budget quality, or a 24 sqm corner stand at premium quality. The premium corner stand will typically generate fewer total visitor interactions, but a higher proportion of qualified ones — and will produce significantly stronger brand recall among visitors who do engage.</p>
+      <p>The inline budget stand will generate more badge scans. Which outcome you value more should drive your decision.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">The One Rule That Applies in Every Case</h2>
+      <p>Whatever size you choose, do not underspend on lighting. Lighting is the highest-leverage budget item in exhibition stand design — it affects how visitors perceive the stand from a distance, how premium the materials look up close, and how long people stay. A modest stand with excellent lighting will outperform an expensive stand with poor lighting almost every time.</p>
+
+      <div style="background:var(--bg-surface);border-left:4px solid var(--orange);padding:24px 28px;border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:40px 0;">
+        <p style="margin:0;font-style:italic;color:var(--text-primary);font-size:1.05rem;">"We regularly tell clients to book less space and spend more on the build. It is not what they expect to hear — but it is usually the right answer."</p>
+      </div>
+
+      <p>If you want an honest view of how to allocate your specific budget for maximum impact, <a href="../contact.html" style="color:var(--orange);">send us your details</a>. We will give you our recommendation — including when the answer is to spend less with us on a smaller stand.</p>
+    </div>
+    </div><!-- /en -->
+
+    <!-- ESPAÑOL -->
+    <div data-lang="es" style="display:none">
+    <div class="reveal" style="color:var(--text-secondary);line-height:1.9;font-size:1.02rem;">
+      <p>Cuando los expositores se enfrentan a una restricción presupuestaria, el instinto suele ser reducir el espacio en lugar de reducir la calidad de la construcción. Este suele ser el trade-off incorrecto. Un stand de 24 m² bellamente diseñado supera consistentemente a un stand mediocre de 48 m² en todas las métricas que importan — calidad de leads, tiempo de permanencia de los visitantes, percepción de la marca y tasa de conversión.</p>
+      <p>En 2026, a medida que las ferias se vuelven más competitivas y cada inversión en stands está bajo un mayor escrutinio comercial, acertar con esta asignación es más importante que nunca.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Qué Compra Realmente el Espacio en el Suelo</h2>
+      <p>Más espacio te da tres cosas: más espacio físico para personas, productos y demostraciones; mayor presencia visual en el pabellón; y la capacidad de calificar para una posición de esquina o isla. Por sí mismo, no hace que los visitantes se detengan, se comprometan o te recuerden.</p>
+      <p>En la mayoría de las ferias, el 80% de los visitantes decide si entrar a un stand en tres segundos de pasar por delante. Esa decisión está impulsada casi en su totalidad por el impacto visual — iluminación, estructura, claridad de marca — no por los metros cuadrados que hayas reservado.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Qué Compra Realmente la Calidad de Construcción</h2>
+      <p>La calidad de construcción premium — buenos materiales, iluminación considerada, gráficas sólidas, espacios de reunión bien diseñados — te compra credibilidad antes de que nadie haya hablado contigo. En los mercados B2B, donde las decisiones de compra implican confianza y evaluación del riesgo, la calidad física de tu stand comunica directamente sobre la calidad de tu producto o servicio.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">El Marco de Decisión</h2>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Si tu objetivo es la generación de leads de alto volumen</h3>
+      <p>Prioriza el espacio en el suelo y los layouts abiertos. Más espacio abierto significa que más personas pueden entrar físicamente al stand simultáneamente. Combinado con una presencia perimetral fuerte, una huella mayor entregará más conversaciones en total.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Si tu objetivo son conversaciones cualificadas de alto valor</h3>
+      <p>Prioriza la calidad sobre el tamaño. Un stand más pequeño con un área de reunión privada, materiales premium y mensajes enfocados generará mejores conversaciones que un stand más grande con iluminación pobre. Tu equipo de ventas cerrará más de 15 buenas conversaciones que de 60 mediocres.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Si tu objetivo es el posicionamiento de marca</h3>
+      <p>La calidad gana sin dudas. Los stands que definen cómo se percibe una empresa están definidos por la calidad y la distinción de su diseño, no por su huella.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Los Números Detrás de la Decisión</h2>
+      <p>Para concretar: si tienes €40.000 para un stand en una feria europea importante, tus opciones pueden incluir un stand en línea de 48 m² a calidad de presupuesto, o un stand de esquina de 24 m² a calidad premium. El stand de esquina premium generará menos interacciones totales con visitantes, pero una mayor proporción de cualificadas — y producirá un recuerdo de marca significativamente más fuerte.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">La Regla que Aplica en Todos los Casos</h2>
+      <p>Sea cual sea el tamaño que elijas, no gastes poco en iluminación. La iluminación es la partida presupuestaria de mayor apalancamiento en el diseño de stands. Un stand modesto con excelente iluminación superará a un stand caro con iluminación pobre casi siempre.</p>
+
+      <div style="background:var(--bg-surface);border-left:4px solid var(--orange);padding:24px 28px;border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:40px 0;">
+        <p style="margin:0;font-style:italic;color:var(--text-primary);font-size:1.05rem;">"Regularmente le decimos a los clientes que reserven menos espacio y gasten más en la construcción. No es lo que esperan escuchar — pero suele ser la respuesta correcta."</p>
+      </div>
+
+      <p>Si quieres una visión honesta de cómo asignar tu presupuesto específico para el máximo impacto, <a href="../contact.html" style="color:var(--orange);">envíanos tus detalles</a>. Te daremos nuestra recomendación — incluyendo cuando la respuesta sea gastar menos con nosotros en un stand más pequeño.</p>
+    </div>
+    </div><!-- /es -->
+
+    <!-- DEUTSCH -->
+    <div data-lang="de" style="display:none">
+    <div class="reveal" style="color:var(--text-secondary);line-height:1.9;font-size:1.02rem;">
+      <p>Wenn Aussteller auf eine Budgetbeschränkung stoßen, ist der Instinkt in der Regel, die Standfläche zu reduzieren statt die Bauqualität. Das ist oft der falsche Trade-off. Ein schön gestalteter 24 qm Stand übertrifft einen mittelmäßigen 48 qm Stand konsistent bei jeder wichtigen Kennzahl — Lead-Qualität, Verweildauer der Besucher, Markenwahrnehmung und Konversionsrate.</p>
+      <p>Im Jahr 2026, in dem Messen wettbewerbsintensiver werden und jede Standinvestition unter stärkerem kommerziellen Druck steht, ist die richtige Zuteilung wichtiger denn je.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Was Standfläche Wirklich Kauft</h2>
+      <p>Mehr Standfläche bietet Ihnen drei Dinge: mehr physischen Raum für Personen, Produkte und Demonstrationen; größere visuelle Präsenz auf dem Messeboden; und die Möglichkeit, sich für eine Eck- oder Inselposition zu qualifizieren. Sie lässt Besucher allein nicht anhalten, sich engagieren oder Sie erinnern.</p>
+      <p>Auf den meisten Messen entscheiden 80% der Besucher innerhalb von drei Sekunden, ob sie einen Stand betreten. Diese Entscheidung wird fast ausschließlich durch visuelle Wirkung getrieben — Beleuchtung, Struktur, Markenklarheit — nicht durch die gebuchten Quadratmeter.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Was Bauqualität Wirklich Kauft</h2>
+      <p>Premium-Bauqualität — gute Materialien, durchdachte Beleuchtung, starke Grafiken, gut gestaltete Besprechungsräume — kauft Ihnen Glaubwürdigkeit, bevor jemand mit Ihnen gesprochen hat. In B2B-Märkten kommuniziert die physische Qualität Ihres Standes direkt über die Qualität Ihres Produkts oder Ihrer Dienstleistung.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Der Entscheidungsrahmen</h2>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Wenn Ihr Ziel hochvolumige Lead-Generierung ist</h3>
+      <p>Priorisieren Sie Standfläche und offene Layouts. Mehr offener Raum bedeutet, dass mehr Menschen gleichzeitig physisch den Stand betreten können. Kombiniert mit einer starken Perimeterpr­äsenz liefert eine größere Standfläche mehr Gesamtgespräche.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Wenn Ihr Ziel hochwertige, qualifizierte Gespräche sind</h3>
+      <p>Priorisieren Sie Qualität über Größe. Ein kleinerer Stand mit einem privaten Besprechungsbereich, Premium-Materialien und fokussierter Botschaft wird bessere Gespräche generieren als ein größerer Stand mit schlechter Beleuchtung. Ihr Vertriebsteam wird mehr aus 15 guten Gesprächen schließen als aus 60 mittelmäßigen.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">Wenn Ihr Ziel Markenpositionierung ist</h3>
+      <p>Qualität gewinnt ohne Frage. Die Stände, die definieren, wie ein Unternehmen wahrgenommen wird, sind durch die Qualität und Eigenart ihres Designs definiert, nicht durch ihre Standfläche.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Die Zahlen Hinter der Entscheidung</h2>
+      <p>Konkret: Wenn Sie €40.000 für einen Stand auf einer großen europäischen Messe haben, könnten Ihre Optionen einen 48 qm Reihenstand in Budgetqualität oder einen 24 qm Eckstand in Premiumqualität umfassen. Der Premium-Eckstand wird typischerweise weniger Gesamtbesucherinteraktionen generieren, aber einen höheren Anteil qualifizierter — und eine deutlich stärkere Markenerinnerung bei Besuchern erzeugen, die sich engagieren.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Die Eine Regel, Die in Jedem Fall Gilt</h2>
+      <p>Egal für welche Größe Sie sich entscheiden, sparen Sie nicht bei der Beleuchtung. Beleuchtung ist die wirkungsvollste Budgetposition im Messestanddesign. Ein bescheidener Stand mit hervorragender Beleuchtung übertrifft einen teuren Stand mit schlechter Beleuchtung fast jedes Mal.</p>
+
+      <div style="background:var(--bg-surface);border-left:4px solid var(--orange);padding:24px 28px;border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:40px 0;">
+        <p style="margin:0;font-style:italic;color:var(--text-primary);font-size:1.05rem;">"Wir sagen Kunden regelmäßig, weniger Fläche zu buchen und mehr in den Aufbau zu investieren. Das ist nicht das, was sie zu hören erwarten — aber es ist meist die richtige Antwort."</p>
+      </div>
+
+      <p>Wenn Sie eine ehrliche Einschätzung wünschen, wie Sie Ihr spezifisches Budget für maximale Wirkung einsetzen können, <a href="../contact.html" style="color:var(--orange);">senden Sie uns Ihre Daten</a>. Wir geben Ihnen unsere Empfehlung — auch wenn die Antwort bedeutet, weniger bei uns für einen kleineren Stand auszugeben.</p>
+    </div>
+    </div><!-- /de -->
+
+    <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border-light);" class="reveal">
+      <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Back to Insights</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <div class="container">
+    <div class="cta-content reveal">
+      <div class="cta-text">
+        <p class="section-label light">Make Your Budget Work Harder</p>
+        <h2 class="cta-title">Get a Free 3D Concept &amp;<br><span class="highlight">Honest Budget Advice</span></h2>
+        <p class="cta-subtitle">Tell us your show, floor space, and budget. We'll show you exactly what's possible — and where to spend it.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="../contact.html" class="btn btn-primary btn-lg">Request Free Quote <i class="fas fa-arrow-right"></i></a>
+        <a href="../portfolio.html" class="btn btn-outline-white btn-lg">View Our Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+</main><!-- ===== /MAIN CONTENT (opened in header.php) ===== -->
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div>
+        <div class="footer-logo">
+          <img src="../../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" width="612" height="408" style="height:36px;width:auto;display:block;filter:brightness(0) invert(1);">
+          <span class="footer-logo-text">Expo<span class="footer-logo-accent">Axis</span></span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">Your dedicated exhibition partner — from first concept to final installation, across Europe and beyond.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://wa.me/34643372885" class="social-btn wa-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+
+
+      </div>
+
+      <!-- Company links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.company">Company</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../about.html" data-i18n="footer.links.aboutUs">About Us</a></li>
+          <li><a class="footer-link" href="../services.html" data-i18n="footer.links.ourServices">Our Services</a></li>
+          <li><a class="footer-link" href="../portfolio.html" data-i18n="footer.links.portfolio">Portfolio</a></li>
+          <li><a class="footer-link" href="../case-studies.html" data-i18n="footer.links.caseStudies">Case Studies</a></li>
+          <li><a class="footer-link" href="../industries.html" data-i18n="footer.links.industries">Industries</a></li>
+          <li><a class="footer-link" href="index.html" data-i18n="footer.links.insights">Insights</a></li>
+        </ul>
+      </div>
+
+      <!-- Services links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.services">Services</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../services.html#design" data-i18n="footer.links.customStandDesign">Custom Stand Design</a></li>
+          <li><a class="footer-link" href="../services.html#modular" data-i18n="footer.links.modularBooths">Modular Booths</a></li>
+          <li><a class="footer-link" href="../services.html#fabrication" data-i18n="footer.links.fabrication">Fabrication</a></li>
+          <li><a class="footer-link" href="../services.html#installation" data-i18n="footer.links.installation">Installation</a></li>
+          <li><a class="footer-link" href="../services.html#graphics" data-i18n="footer.links.graphicsBranding">Graphics &amp; Branding</a></li>
+          <li><a class="footer-link" href="../services.html#logistics" data-i18n="footer.links.storageLogistics">Storage &amp; Logistics</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.getInTouch">Get in Touch</h3>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.phone">Phone</strong>
+            <a href="tel:+34643372885">+34 643 372 885</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.email">Email</strong>
+            <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.workingHours">Working Hours</strong>
+            <span data-i18n="footer.workingHoursValue">Mon–Fri 10am–6pm CET</span>
+          </div>
+        </div>
+
+        <a href="../contact.html" class="btn btn-primary btn-sm" style="margin-top:16px;">
+          <span data-i18n="common.requestQuote">Request Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-bottom-copy">
+        &copy; <span id="currentYear">2025</span> ExpoAxis. <span data-i18n="common.allRightsReserved">All Rights Reserved.</span>
+      </p>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="../../policies/privacy-policy.html" data-i18n="common.privacyPolicy">Privacy Policy</a>
+        <a class="footer-bottom-link" href="../../policies/terms.html" data-i18n="common.termsConditions">Terms &amp; Conditions</a>
+        <a class="footer-bottom-link" href="../../policies/privacy-policy.html#cookies" data-i18n="common.cookiePolicy">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floating-btns" aria-label="Quick contact buttons">
+  <a href="tel:+34643372885"
+     class="float-btn float-phone"
+     aria-label="Call ExpoAxis">
+    <i class="fas fa-phone" aria-hidden="true"></i>
+  </a>
+  <a href="https://wa.me/34643372885"
+     class="float-btn float-whatsapp wa-link"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Message ExpoAxis on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" data-i18n-aria-label="common.backToTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- ===== COOKIE CONSENT ===== -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  <p><span data-i18n="cookie.text">We use cookies to improve your browsing experience. By continuing, you agree to our</span> <a href="../../policies/privacy-policy.html" data-i18n="cookie.policyLink">Privacy Policy</a>.</p>
+  <button class="cookie-accept" onclick="acceptCookies()" data-i18n="cookie.acceptAll">Accept All</button>
+  <button class="cookie-decline" onclick="declineCookies()" data-i18n="cookie.decline">Decline</button>
+</div>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+<!-- Load order: utilities → navbar → animations → forms -->
+<script src="../../js/i18n.js"></script>
+<script src="../../js/main.js"></script>
+<script src="../../js/navbar.js"></script>
+<script src="../../js/animations.js"></script>
+<script src="../../js/forms.js"></script>
+
+</body>
+</html>

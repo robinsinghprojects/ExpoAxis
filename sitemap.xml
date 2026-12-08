@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Canonical URLs only, pointing at the static GitHub Pages files.
+  The two /policies/ pages are intentionally omitted: they send
+  <meta name="robots" content="noindex, follow">.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url><loc>https://www.expoaxis.com/</loc></url>
+
+  <url><loc>https://www.expoaxis.com/pages/about.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/services.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/portfolio.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/industries.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/case-studies.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/contact.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/blog/index.html</loc></url>
+
+  <url><loc>https://www.expoaxis.com/pages/blog/custom-vs-modular-exhibition-stands.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/blog/exhibition-stand-lighting.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/blog/exhibition-stand-roi.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/blog/gitex-exhibitor-guide.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/blog/hannover-messe-guide.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/blog/stand-size-vs-quality.html</loc></url>
+  <url><loc>https://www.expoaxis.com/pages/blog/sustainable-exhibition-stands.html</loc></url>
+
+</urlset>

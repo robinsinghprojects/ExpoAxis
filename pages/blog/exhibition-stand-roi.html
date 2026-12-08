@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===== PRIMARY SEO ===== -->
+  <title>Exhibition Stand ROI: How to Measure Success Beyond Footfall — ExpoAxis</title>
+  <meta name="description" content="Most exhibitors measure trade show success by counting badge scans. Here is the full ROI framework we give every client before their show.">
+      <link rel="canonical" href="https://www.expoaxis.com/pages/blog/exhibition-stand-roi.html">
+
+  
+  <!-- ===== FAVICONS / PWA ===== -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/favicon/favicon-16x16.png">
+  <link rel="shortcut icon" href="../../assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../../assets/favicon/site.webmanifest">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- ===== FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+  <!-- ===== ICONS =====
+       Preload + onload swap keeps FA off the critical path.
+       window.load fallback applies the stylesheet if onload never fires
+       (blocked script, print-media trap). noscript covers no-JS. -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+  <script>
+  (function () {
+    var href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css';
+    function apply() {
+      if (document.querySelector('link[rel="stylesheet"][href="' + href + '"]')) return;
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = href;
+      document.head.appendChild(l);
+    }
+    var pre = document.querySelector('link[rel="preload"][as="style"][href="' + href + '"]');
+    if (pre) {
+      window.addEventListener('load', function () {
+        if (pre.rel !== 'stylesheet') apply();
+      });
+    }
+  })();
+  </script>
+
+  <!-- ===== STYLESHEETS (load order matters) ===== -->
+  <link rel="stylesheet" href="../../css/main.css">
+  <link rel="stylesheet" href="../../css/animations.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/responsive.css">
+
+  </head>
+<body>
+
+<!-- ===== SKIP LINK ===== -->
+<a class="skip-link" href="#main" data-i18n="common.skipToContent">Skip to content</a>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar light-nav" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <a href="../../index.html" class="nav-logo" aria-label="ExpoAxis home">
+      <img src="../../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" class="nav-logo-img" width="612" height="408" style="height:36px;width:auto;display:block;">
+      <span class="nav-logo-text">Expo<span class="nav-logo-accent">Axis</span></span>
+    </a>
+
+    <!-- Desktop nav links -->
+    <ul class="nav-links" role="list">
+      <li><a class="nav-link" href="../../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="nav-link" href="../about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="nav-link" href="../services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="nav-link" href="../portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="nav-link" href="../industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="nav-link" href="index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+
+    <!-- Nav right: CTA + hamburger + language switcher -->
+    <div class="nav-right">
+      <a href="../contact.html" class="btn btn-primary btn-sm"><span data-i18n="nav.getFreeQuote">Get Free Quote</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-switcher-btn" id="langSwitcherBtn" data-i18n-aria-label="nav.selectLanguage" aria-label="Select language" aria-expanded="false" aria-haspopup="listbox">
+          <span class="lang-code" id="langCode">EN</span>
+          <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown" role="listbox">
+          <button class="lang-option active" data-lang="en" role="option" aria-selected="true">
+            <span>English</span>
+          </button>
+          <button class="lang-option" data-lang="es" role="option" aria-selected="false">
+            <span>Español</span>
+          </button>
+          <button class="lang-option" data-lang="de" role="option" aria-selected="false">
+            <span>Deutsch</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="sr-only" id="mobileClose" aria-label="Close menu">Close</button>
+  <nav aria-label="Mobile navigation">
+    <ul class="mobile-nav-links" role="list">
+      <li><a class="mobile-nav-link" href="../../index.html" data-i18n="nav.home">Home</a></li>
+      <li><a class="mobile-nav-link" href="../about.html" data-i18n="nav.about">About</a></li>
+      <li><a class="mobile-nav-link" href="../services.html" data-i18n="nav.services">Services</a></li>
+      <li><a class="mobile-nav-link" href="../portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+      <li><a class="mobile-nav-link" href="../industries.html" data-i18n="nav.industries">Industries</a></li>
+      <li><a class="mobile-nav-link" href="index.html" data-i18n="nav.insights">Insights</a></li>
+    </ul>
+    <div class="mobile-cta">
+      <a href="../contact.html" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+        <span data-i18n="nav.getFreeQuote">Get Free Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </div>
+    <div class="mobile-lang-row">
+      <button class="mobile-lang-btn active" data-lang="en" onclick="I18n.switchTo('en')">EN</button>
+      <button class="mobile-lang-btn" data-lang="es" onclick="I18n.switchTo('es')">ES</button>
+      <button class="mobile-lang-btn" data-lang="de" onclick="I18n.switchTo('de')">DE</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ===== MAIN CONTENT (closed in footer.php) ===== -->
+<main id="main" tabindex="-1">
+
+
+<section class="page-hero" aria-labelledby="article-heading">
+  <div class="page-hero-pattern" aria-hidden="true"></div>
+  <div class="page-hero-glow" aria-hidden="true"></div>
+  <div class="container page-hero-content">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <span class="breadcrumb-item"><a href="../../index.html">Home</a></span>
+      <span class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item"><a href="index.html">Insights</a></span>
+      <span class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></span>
+      <span class="breadcrumb-item active">Stand ROI</span>
+    </nav>
+    <div class="section-label light">Stand Design</div>
+    <h1 class="section-title light hero-title-anim" id="article-heading" style="font-size:clamp(1.8rem,4vw,2.8rem);max-width:760px;">
+      The Complete Guide to Exhibition Stand ROI: How to Measure Success Beyond Footfall
+    </h1>
+    <p class="section-subtitle light" style="margin-top:16px;max-width:600px;">
+      Most exhibitors count badge scans and call it a result. Here's the full framework we give every client before their show.
+    </p>
+    <div style="margin-top:20px;font-size:0.85rem;color:rgba(255,255,255,0.55);">
+      <i class="far fa-calendar"></i> April 2026 &nbsp;·&nbsp; <i class="far fa-clock"></i> 7 min read
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-primary);">
+  <div class="container-sm" style="max-width:760px;">
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+    <div class="reveal" style="color:var(--text-secondary);line-height:1.9;font-size:1.02rem;">
+      <p>Every year, companies spend tens of thousands of euros on exhibition stands, travel, logistics, and staff — then try to justify the investment by counting how many people walked through the stand. That number is almost meaningless.</p>
+      <p>Footfall tells you how visible you were. It tells you nothing about whether exhibiting actually moved your business forward. At ExpoAxis, before we design a single square metre of stand space, we ask every client the same question: <strong>what does success look like for you at this show?</strong> In 2026, with budgets under more scrutiny than ever, having a clear answer to that question is not optional.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">The Four Layers of Exhibition ROI</h2>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">1. Pipeline ROI — The Only Number That Truly Matters</h3>
+      <p>How many qualified leads did you generate, and what is their combined pipeline value? A stand that generates 20 deeply qualified conversations is worth more than one that attracts 200 badge scans from students and competitors. Before each show, define what a "qualified lead" means for your business. Brief your stand staff on the qualification criteria. Track it during the show. Compare it against the total cost of attendance.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">2. Brand ROI — Harder to Measure, Easy to Feel</h3>
+      <p>Did your stand make competitors take notice? Did buyers in your sector leave with a clearer, more premium impression of your brand? Brand ROI compounds over multiple shows — it's why companies that exhibit consistently outperform those that treat each show as a one-off experiment. Proxy metrics: media mentions, social shares of your stand, inbound enquiries in the two weeks after the show, and competitor reactions.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">3. Intelligence ROI — What You Learned</h3>
+      <p>Trade shows are the densest concentration of your market in one place. What did you learn about competitor positioning? Which product demos got the most engagement? In 2026, with AI tools reshaping entire industries, the real-world signals from a show floor are often more reliable than any market report. Schedule a debrief within 48 hours of the show closing. Capture insights while they're fresh.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">4. Relationship ROI — Existing Clients and Partners</h3>
+      <p>Many exhibitors overlook the value of using a trade show to deepen relationships with existing clients. A private meeting space on a double-deck stand, a hosted breakfast, or even just a dedicated area away from the show floor noise can generate significant retention value.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">How Your Stand Design Directly Affects ROI</h2>
+      <ul style="padding-left:20px;display:flex;flex-direction:column;gap:10px;margin:16px 0;">
+        <li><strong>Open vs. closed layouts</strong> — Open stands with clear sightlines generate more spontaneous walk-ins. Closed or semi-private configurations are better for high-value conversations.</li>
+        <li><strong>Height and visibility</strong> — Taller structures are visible from further away. On a crowded show floor, being seen from 30 metres away is worth more than any graphic.</li>
+        <li><strong>Demo zones</strong> — Stands built around live product demonstrations consistently outperform display-only stands on lead quality metrics.</li>
+        <li><strong>Meeting spaces</strong> — A dedicated private meeting area increases average conversation length by 3–4 minutes, which correlates directly with conversion rates.</li>
+      </ul>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">The Pre-Show ROI Brief</h2>
+      <p>Before every project, we ask clients to complete a one-page brief: target visitor profile, primary objective, number of staff on stand, key products to feature, and one metric they will use to decide whether the show was worth attending. This single document shapes every design decision that follows.</p>
+
+      <div style="background:var(--bg-surface);border-left:4px solid var(--orange);padding:24px 28px;border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:40px 0;">
+        <p style="margin:0;font-style:italic;color:var(--text-primary);font-size:1.05rem;">"The stands that generate the highest ROI are never the most expensive ones. They are the ones built around the clearest brief."</p>
+      </div>
+
+      <p>If you're planning your next exhibition and want to build a stand around a measurable outcome, <a href="../contact.html" style="color:var(--orange);">get in touch with our team</a>. We'll start with the brief — not the render.</p>
+    </div>
+    </div><!-- /en -->
+
+    <!-- ESPAÑOL -->
+    <div data-lang="es" style="display:none">
+    <div class="reveal" style="color:var(--text-secondary);line-height:1.9;font-size:1.02rem;">
+      <p>Cada año, las empresas invierten decenas de miles de euros en stands, viajes, logística y personal — y luego intentan justificar la inversión contando cuántas personas pasaron por el stand. Ese número es casi irrelevante.</p>
+      <p>El tráfico te dice qué tan visible fuiste. No te dice si realmente tu presencia hizo avanzar el negocio. En ExpoAxis, antes de diseñar un solo metro cuadrado de espacio, hacemos a cada cliente la misma pregunta: <strong>¿qué significa el éxito para ti en esta feria?</strong> En 2026, con los presupuestos bajo más escrutinio que nunca, tener una respuesta clara a esa pregunta no es opcional.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Las Cuatro Capas del ROI en Ferias</h2>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">1. ROI de Pipeline — El único número que realmente importa</h3>
+      <p>¿Cuántos leads cualificados generaste y cuál es su valor combinado en pipeline? Un stand que genera 20 conversaciones profundamente cualificadas vale más que uno que atrae 200 escaneos de badges. Antes de cada feria, define qué significa un "lead cualificado" para tu negocio. Mídelo durante la feria y compáralo con el coste total de asistencia.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">2. ROI de Marca — Difícil de medir, fácil de sentir</h3>
+      <p>¿Tu stand hizo que los competidores se fijaran en ti? ¿Los compradores se fueron con una impresión más premium de tu marca? El ROI de marca se acumula a lo largo de múltiples ferias. Métricas proxy: menciones en medios, compartidos en redes sociales, consultas entrantes en las dos semanas posteriores y reacciones de competidores.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">3. ROI de Inteligencia — Lo que aprendiste</h3>
+      <p>Las ferias son la mayor concentración de tu mercado en un solo lugar. ¿Qué aprendiste sobre la competencia? En 2026, con la IA redefiniendo industrias enteras, las señales del mundo real desde el pabellón son a menudo más fiables que cualquier informe de mercado. Programa un debrief en las 48 horas posteriores al cierre.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">4. ROI de Relaciones — Clientes y socios existentes</h3>
+      <p>Muchos expositores pasan por alto el valor de usar una feria para profundizar las relaciones con clientes existentes. Un espacio de reunión privado, un desayuno organizado, o simplemente un área alejada del ruido del pabellón puede generar un valor de retención significativo.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Cómo el Diseño de tu Stand Afecta Directamente el ROI</h2>
+      <ul style="padding-left:20px;display:flex;flex-direction:column;gap:10px;margin:16px 0;">
+        <li><strong>Layouts abiertos vs. cerrados</strong> — Los stands abiertos generan más visitas espontáneas. Las configuraciones cerradas son mejores para conversaciones de alto valor.</li>
+        <li><strong>Altura y visibilidad</strong> — Las estructuras más altas son visibles desde más lejos. Ser visto desde 30 metros vale más que cualquier gráfica.</li>
+        <li><strong>Zonas de demostración</strong> — Los stands con demostraciones en vivo superan a los expositivos en métricas de calidad de leads.</li>
+        <li><strong>Espacios de reunión</strong> — Un área privada dedicada aumenta la duración media de la conversación entre 3 y 4 minutos, correlacionándose directamente con las tasas de conversión.</li>
+      </ul>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">El Brief de ROI Pre-Feria</h2>
+      <p>Antes de cada proyecto, pedimos a los clientes que completen un brief de una página: perfil del visitante objetivo, objetivo principal, número de personal en el stand, productos clave y una métrica para decidir si la feria mereció la pena.</p>
+
+      <div style="background:var(--bg-surface);border-left:4px solid var(--orange);padding:24px 28px;border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:40px 0;">
+        <p style="margin:0;font-style:italic;color:var(--text-primary);font-size:1.05rem;">"Los stands que generan el mayor ROI nunca son los más caros. Son los que se construyen alrededor del brief más claro."</p>
+      </div>
+
+      <p>Si estás planificando tu próxima feria y quieres construir un stand alrededor de un resultado medible, <a href="../contact.html" style="color:var(--orange);">ponte en contacto con nuestro equipo</a>. Empezaremos con el brief — no con el render.</p>
+    </div>
+    </div><!-- /es -->
+
+    <!-- DEUTSCH -->
+    <div data-lang="de" style="display:none">
+    <div class="reveal" style="color:var(--text-secondary);line-height:1.9;font-size:1.02rem;">
+      <p>Jedes Jahr geben Unternehmen Zehntausende von Euro für Messestände, Reisen, Logistik und Personal aus — und versuchen dann, die Investition zu rechtfertigen, indem sie Besucherzahlen zählen. Diese Zahl ist fast bedeutungslos.</p>
+      <p>Besucherzahlen sagen Ihnen, wie sichtbar Sie waren. Sie sagen Ihnen nichts darüber, ob die Messeteilnahme Ihr Geschäft vorangebracht hat. Bei ExpoAxis stellen wir jedem Kunden dieselbe Frage: <strong>Was bedeutet Erfolg für Sie auf dieser Messe?</strong> Im Jahr 2026, in dem Budgets stärker denn je hinterfragt werden, ist eine klare Antwort auf diese Frage keine Option mehr.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Die Vier Ebenen des Messe-ROI</h2>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">1. Pipeline-ROI — Die einzige Zahl, die wirklich zählt</h3>
+      <p>Wie viele qualifizierte Leads haben Sie generiert und was ist ihr kombinierter Pipeline-Wert? Ein Stand mit 20 tiefen Qualifikationsgesprächen ist mehr wert als einer mit 200 Badge-Scans von Studierenden. Definieren Sie vor jeder Messe, was ein qualifizierter Lead bedeutet, und vergleichen Sie das Ergebnis mit den Gesamtkosten der Teilnahme.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">2. Marken-ROI — Schwer zu messen, leicht zu spüren</h3>
+      <p>Hat Ihr Stand die Aufmerksamkeit von Wettbewerbern erregt? Haben Einkäufer die Messe mit einem klareren, hochwertigeren Eindruck Ihrer Marke verlassen? Marken-ROI summiert sich über mehrere Messen. Proxy-Kennzahlen: Medienerwähnungen, Social-Media-Shares, eingehende Anfragen in den zwei Wochen danach.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">3. Informations-ROI — Was Sie gelernt haben</h3>
+      <p>Messen sind die dichteste Konzentration Ihres Marktes an einem Ort. Im Jahr 2026, in dem KI ganze Branchen umgestaltet, sind die realen Signale vom Messeboden oft verlässlicher als jeder Marktbericht. Planen Sie ein Debriefing innerhalb von 48 Stunden nach Messeschluss.</p>
+
+      <h3 style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--text-primary);margin:28px 0 10px;">4. Beziehungs-ROI — Bestehende Kunden und Partner</h3>
+      <p>Viele Aussteller übersehen den Wert, eine Messe zu nutzen, um Beziehungen zu bestehenden Kunden zu vertiefen. Ein privater Besprechungsbereich, ein gehostetes Frühstück oder ein dedizierter Bereich abseits des Messehallenlärms kann erheblichen Kundenbindungswert generieren.</p>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Wie Ihr Stand-Design den ROI direkt beeinflusst</h2>
+      <ul style="padding-left:20px;display:flex;flex-direction:column;gap:10px;margin:16px 0;">
+        <li><strong>Offene vs. geschlossene Layouts</strong> — Offene Stände generieren mehr spontane Besuche. Geschlossene Konfigurationen eignen sich besser für hochwertige Gespräche.</li>
+        <li><strong>Höhe und Sichtbarkeit</strong> — Höhere Strukturen sind aus größerer Entfernung sichtbar. Aus 30 Metern gesehen zu werden ist mehr wert als jede Grafik.</li>
+        <li><strong>Demo-Zonen</strong> — Stände mit Live-Demonstrationen übertreffen reine Ausstellungsstände bei Lead-Qualitätskennzahlen.</li>
+        <li><strong>Besprechungsräume</strong> — Ein dedizierter privater Besprechungsbereich erhöht die durchschnittliche Gesprächsdauer um 3–4 Minuten, was direkt mit Konversionsraten korreliert.</li>
+      </ul>
+
+      <h2 style="font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin:40px 0 16px;">Das Vor-Messe-ROI-Brief</h2>
+      <p>Vor jedem Projekt bitten wir Kunden, ein einseitiges Brief auszufüllen: Zielbeschreiberprofil, Primärziel, Anzahl des Standpersonals, Schlüsselprodukte und eine Kennzahl, anhand derer sie entscheiden, ob die Messe es wert war. Dieses Dokument prägt jede Designentscheidung.</p>
+
+      <div style="background:var(--bg-surface);border-left:4px solid var(--orange);padding:24px 28px;border-radius:0 var(--radius-lg) var(--radius-lg) 0;margin:40px 0;">
+        <p style="margin:0;font-style:italic;color:var(--text-primary);font-size:1.05rem;">"Die Stände mit dem höchsten ROI sind nie die teuersten. Es sind die, die rund um das klarste Brief gebaut wurden."</p>
+      </div>
+
+      <p>Wenn Sie Ihre nächste Messe planen und einen Stand rund um ein messbares Ergebnis bauen möchten, <a href="../contact.html" style="color:var(--orange);">nehmen Sie Kontakt mit unserem Team auf</a>. Wir beginnen mit dem Brief — nicht mit dem Render.</p>
+    </div>
+    </div><!-- /de -->
+
+    <div style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border-light);" class="reveal">
+      <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Back to Insights</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <div class="container">
+    <div class="cta-content reveal">
+      <div class="cta-text">
+        <p class="section-label light">Ready to Exhibit?</p>
+        <h2 class="cta-title">Get Your Free 3D Stand Concept<br><span class="highlight">Within 48 Hours</span></h2>
+        <p class="cta-subtitle">Tell us your show, your goals, and your floor space. We'll do the rest.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="../contact.html" class="btn btn-primary btn-lg">Request Free Quote <i class="fas fa-arrow-right"></i></a>
+        <a href="../portfolio.html" class="btn btn-outline-white btn-lg">View Our Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+</main><!-- ===== /MAIN CONTENT (opened in header.php) ===== -->
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo" aria-label="Site footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div>
+        <div class="footer-logo">
+          <img src="../../assets/images/logo/Logo-No-BG.png" alt="ExpoAxis" width="612" height="408" style="height:36px;width:auto;display:block;filter:brightness(0) invert(1);">
+          <span class="footer-logo-text">Expo<span class="footer-logo-accent">Axis</span></span>
+        </div>
+        <p class="footer-tagline" data-i18n="footer.tagline">Your dedicated exhibition partner — from first concept to final installation, across Europe and beyond.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="https://wa.me/34643372885" class="social-btn wa-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+
+
+      </div>
+
+      <!-- Company links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.company">Company</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../about.html" data-i18n="footer.links.aboutUs">About Us</a></li>
+          <li><a class="footer-link" href="../services.html" data-i18n="footer.links.ourServices">Our Services</a></li>
+          <li><a class="footer-link" href="../portfolio.html" data-i18n="footer.links.portfolio">Portfolio</a></li>
+          <li><a class="footer-link" href="../case-studies.html" data-i18n="footer.links.caseStudies">Case Studies</a></li>
+          <li><a class="footer-link" href="../industries.html" data-i18n="footer.links.industries">Industries</a></li>
+          <li><a class="footer-link" href="index.html" data-i18n="footer.links.insights">Insights</a></li>
+        </ul>
+      </div>
+
+      <!-- Services links -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.services">Services</h3>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="../services.html#design" data-i18n="footer.links.customStandDesign">Custom Stand Design</a></li>
+          <li><a class="footer-link" href="../services.html#modular" data-i18n="footer.links.modularBooths">Modular Booths</a></li>
+          <li><a class="footer-link" href="../services.html#fabrication" data-i18n="footer.links.fabrication">Fabrication</a></li>
+          <li><a class="footer-link" href="../services.html#installation" data-i18n="footer.links.installation">Installation</a></li>
+          <li><a class="footer-link" href="../services.html#graphics" data-i18n="footer.links.graphicsBranding">Graphics &amp; Branding</a></li>
+          <li><a class="footer-link" href="../services.html#logistics" data-i18n="footer.links.storageLogistics">Storage &amp; Logistics</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="footer-heading" data-i18n="footer.getInTouch">Get in Touch</h3>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.phone">Phone</strong>
+            <a href="tel:+34643372885">+34 643 372 885</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.email">Email</strong>
+            <a href="mailto:info@expoaxis.com">info@expoaxis.com</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <div class="footer-contact-icon"><i class="fas fa-clock" aria-hidden="true"></i></div>
+          <div class="footer-contact-text">
+            <strong data-i18n="footer.workingHours">Working Hours</strong>
+            <span data-i18n="footer.workingHoursValue">Mon–Fri 10am–6pm CET</span>
+          </div>
+        </div>
+
+        <a href="../contact.html" class="btn btn-primary btn-sm" style="margin-top:16px;">
+          <span data-i18n="common.requestQuote">Request Quote</span> <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-bottom-copy">
+        &copy; <span id="currentYear">2025</span> ExpoAxis. <span data-i18n="common.allRightsReserved">All Rights Reserved.</span>
+      </p>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="../../policies/privacy-policy.html" data-i18n="common.privacyPolicy">Privacy Policy</a>
+        <a class="footer-bottom-link" href="../../policies/terms.html" data-i18n="common.termsConditions">Terms &amp; Conditions</a>
+        <a class="footer-bottom-link" href="../../policies/privacy-policy.html#cookies" data-i18n="common.cookiePolicy">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ===== FLOATING BUTTONS ===== -->
+<div class="floating-btns" aria-label="Quick contact buttons">
+  <a href="tel:+34643372885"
+     class="float-btn float-phone"
+     aria-label="Call ExpoAxis">
+    <i class="fas fa-phone" aria-hidden="true"></i>
+  </a>
+  <a href="https://wa.me/34643372885"
+     class="float-btn float-whatsapp wa-link"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Message ExpoAxis on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" data-i18n-aria-label="common.backToTop" aria-label="Back to top">
+  <i class="fas fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<!-- ===== COOKIE CONSENT ===== -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  <p><span data-i18n="cookie.text">We use cookies to improve your browsing experience. By continuing, you agree to our</span> <a href="../../policies/privacy-policy.html" data-i18n="cookie.policyLink">Privacy Policy</a>.</p>
+  <button class="cookie-accept" onclick="acceptCookies()" data-i18n="cookie.acceptAll">Accept All</button>
+  <button class="cookie-decline" onclick="declineCookies()" data-i18n="cookie.decline">Decline</button>
+</div>
+
+
+<!-- ===== JAVASCRIPT ===== -->
+<!-- Load order: utilities → navbar → animations → forms -->
+<script src="../../js/i18n.js"></script>
+<script src="../../js/main.js"></script>
+<script src="../../js/navbar.js"></script>
+<script src="../../js/animations.js"></script>
+<script src="../../js/forms.js"></script>
+
+</body>
+</html>
