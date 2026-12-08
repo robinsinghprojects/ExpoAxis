@@ -1,4 +1,38 @@
 /* Dedicated digital services page */
+.services-digital-section {
+  padding: clamp(72px, 8vw, 112px) 0;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.services-digital-section .section-header-center { margin-bottom: 48px; }
+.services-digital-section .section-title { color: var(--white); }
+.services-digital-section .section-subtitle { color: rgba(255,255,255,0.76); }
+
+.services-digital-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.17);
+  border-radius: var(--radius-xl);
+}
+
+.services-digital-card {
+  min-height: 240px;
+  padding: clamp(24px, 3vw, 38px);
+  background: rgba(255,255,255,0.035);
+  border-right: 1px solid rgba(255,255,255,0.17);
+}
+
+.services-digital-card:last-child { border-right: 0; }
+.services-digital-index { color: var(--orange); font-family: var(--font-heading); font-size: 0.9rem; font-weight: 800; }
+.services-digital-card h3 { margin: 28px 0 12px; color: var(--white); font-family: var(--font-heading); font-size: clamp(1.2rem, 1.8vw, 1.55rem); font-weight: 700; line-height: 1.2; }
+.services-digital-card p { max-width: 36ch; color: rgba(255,255,255,0.72); font-size: 0.95rem; line-height: 1.65; }
+
+.services-digital-actions { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 28px; margin-top: 36px; }
+.services-digital-link { display: inline-flex; align-items: center; gap: 9px; color: var(--white); font-size: 0.95rem; font-weight: 700; transition: gap 0.2s ease; }
+.services-digital-link:hover { gap: 14px; }
+
 .digital-hero {
   background: var(--navy);
   color: var(--white);
@@ -214,6 +248,9 @@
 .digital-cta-action p { margin-top: 14px; color: rgba(255,255,255,0.68); font-size: 0.88rem; line-height: 1.5; }
 
 @media (max-width: 900px) {
+  .services-digital-grid { grid-template-columns: 1fr; }
+  .services-digital-card { min-height: 0; border-right: 0; border-bottom: 1px solid rgba(255,255,255,0.17); }
+  .services-digital-card:last-child { border-bottom: 0; }
   .digital-hero-grid, .digital-chapter-grid { grid-template-columns: 1fr; }
   .digital-hero-grid { gap: 48px; }
   .digital-hero h1 { max-width: 12ch; }
@@ -222,6 +259,10 @@
 }
 
 @media (max-width: 600px) {
+  .services-digital-section { padding: 64px 0; }
+  .services-digital-section .section-header-center { margin-bottom: 32px; }
+  .services-digital-actions { align-items: stretch; gap: 18px; }
+  .services-digital-actions .btn { justify-content: center; }
   .digital-hero { padding: 58px 0 68px; }
   .digital-hero-grid { gap: 36px; }
   .digital-hero h1 { font-size: clamp(2.55rem, 12vw, 3.5rem); }
