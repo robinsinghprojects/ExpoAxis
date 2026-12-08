@@ -38,71 +38,123 @@ function toggleFaq(btn) {
 
 
 /* ============================================================
-   CONTACT FORM — mail app handoff (no API)
-   Opens the visitor's default email app with the form details.
-   The visitor must press Send in their email app.
+   CONTACT FORM — EmailJS browser delivery
    ============================================================ */
 (function initContactForm() {
   var form = document.querySelector('.contact-form');
   if (!form) return;
 
-  /* Feedback copy lives in js/i18n.js under contact.form.* so the messages
-     follow the active language. I18n.t() returns the key on a miss, so fall
-     back to English rather than printing a raw key at the user. */
+  var status = form.querySelector('.form-success');
+  var submitButton = form.querySelector('[type="submit"]');
+  var digitalService = form.querySelector('#c-digital-service');
+  var showName = form.querySelector('#c-show');
+  var exhibitionFields = form.querySelector('[data-request-fields="exhibition"]');
+  var digitalFields = form.querySelector('[data-request-fields="digital"]');
+  var honeypot = form.querySelector('#c-website');
+  var emailJsInitialized = false;
+
   var FALLBACK = {
-    successMsg: 'Your email app should open with the message. Press Send there. If it does not open, email:'
+    successMsg: 'Your enquiry has been sent. We will be in touch soon.',
+    setupMsg: 'The contact form is being set up. Please contact us by phone or WhatsApp for now.',
+    sendingMsg: 'Sending your enquiry…',
+    networkError: 'We could not send your enquiry. Please try again or contact us by phone or WhatsApp.'
   };
 
   function msg(key) {
     var path = 'contact.form.' + key;
     var text = (window.I18n && window.I18n.t) ? window.I18n.t(path) : path;
-    if (text === path) text = FALLBACK[key];
-    return text;
+    return text === path ? (FALLBACK[key] || '') : text;
   }
 
-  form.addEventListener('submit', function(e) {
-    e.preventDefault();
+  function showMessage(text, isError) {
+    if (!status) return;
+    status.textContent = text;
+    status.classList.toggle('form-error', !!isError);
+    status.classList.add('show');
+  }
 
-    var data = new FormData(form);
-    var recipient = 'robin.singh@expoaxis.com';
-    var name = (data.get('name') || '').toString().trim();
-    var subject = 'ExpoAxis website enquiry' + (name ? ' - ' + name : '');
-    var fields = [
-      ['Name', 'name'],
-      ['Company', 'company'],
-      ['Email', 'email'],
-      ['Phone', 'phone'],
-      ['Show / event', 'show'],
-      ['Stand size', 'size']
-    ];
-    var lines = fields.map(function(field) {
-      var value = (data.get(field[1]) || '').toString().trim();
-      return field[0] + ': ' + (value || '—');
+  function updateRequestFields() {
+    var selected = form.querySelector('input[name="request_type"]:checked');
+    var isDigital = selected && selected.value === 'Digital services';
+    [
+      { element: exhibitionFields, visible: !isDigital },
+      { element: digitalFields, visible: !!isDigital }
+    ].forEach(function (item) {
+      if (!item.element) return;
+      item.element.classList.toggle('is-collapsed', !item.visible);
+      item.element.setAttribute('aria-hidden', item.visible ? 'false' : 'true');
+      item.element.inert = !item.visible;
     });
-    lines.push('', 'Project details:', (data.get('message') || '').toString().trim());
+    if (showName) {
+      showName.disabled = !!isDigital;
+      showName.required = !isDigital;
+      showName.setAttribute('aria-required', isDigital ? 'false' : 'true');
+    }
+    var size = form.querySelector('#c-size');
+    if (size) size.disabled = !!isDigital;
+    if (digitalService) {
+      digitalService.disabled = !isDigital;
+      digitalService.required = !!isDigital;
+      digitalService.setAttribute('aria-required', isDigital ? 'true' : 'false');
+    }
+  }
 
-    var mailto = 'mailto:' + recipient +
-      '?subject=' + encodeURIComponent(subject) +
-      '&body=' + encodeURIComponent(lines.join('\n'));
-    var success = form.querySelector('.form-success');
+  form.querySelectorAll('input[name="request_type"]').forEach(function (choice) {
+    choice.addEventListener('change', updateRequestFields);
+  });
+  updateRequestFields();
 
-    if (success) {
-      success.classList.remove('form-error');
-      success.classList.add('show');
-      success.replaceChildren();
-      var icon = document.createElement('i');
-      icon.className = 'fas fa-envelope-open-text';
-      icon.setAttribute('aria-hidden', 'true');
-      icon.style.cssText = 'color:var(--orange);margin-right:8px;';
-      success.appendChild(icon);
-      success.appendChild(document.createTextNode(msg('successMsg') + ' '));
-      var emailLink = document.createElement('a');
-      emailLink.href = mailto;
-      emailLink.textContent = recipient;
-      success.appendChild(emailLink);
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+
+    if (honeypot && honeypot.value.trim()) {
+      showMessage(msg('successMsg'), false);
+      form.reset();
+      updateRequestFields();
+      return;
     }
 
-    window.location.href = mailto;
+    var config = window.EXPOAXIS_EMAILJS_CONFIG || {};
+    var configured = config.publicKey && config.serviceId && config.templateId &&
+      !/YOUR_|PASTE_/i.test(config.publicKey + config.serviceId + config.templateId);
+    if (!configured) {
+      showMessage(msg('setupMsg'), true);
+      return;
+    }
+    if (!window.emailjs || typeof window.emailjs.sendForm !== 'function') {
+      showMessage(msg('networkError'), true);
+      return;
+    }
+
+    var submitLabel = submitButton ? (submitButton.querySelector('[data-i18n]') || submitButton) : null;
+    var originalButtonText = submitLabel ? submitLabel.textContent : '';
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.setAttribute('aria-busy', 'true');
+      if (submitLabel) submitLabel.textContent = msg('sendingMsg');
+    }
+    if (status) status.classList.remove('show', 'form-error');
+
+    try {
+      if (!emailJsInitialized) {
+        window.emailjs.init({ publicKey: config.publicKey });
+        emailJsInitialized = true;
+      }
+      await window.emailjs.sendForm(config.serviceId, config.templateId, form);
+      form.reset();
+      updateRequestFields();
+      showMessage(msg('successMsg'), false);
+    } catch (error) {
+      console.error('EmailJS contact form submission failed:', error);
+      showMessage(msg('networkError'), true);
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.removeAttribute('aria-busy');
+        if (submitLabel) submitLabel.textContent = originalButtonText;
+      }
+    }
   });
 })();
 

@@ -17,6 +17,27 @@
 
   if (!navbar) return;
 
+  // Keep the Services category dropdowns self-contained and dismissible.
+  document.querySelectorAll('.nav-services-dropdown[open]').forEach(function(menu) {
+    menu.open = false;
+  });
+  document.querySelectorAll('.mobile-services-dropdown').forEach(function(menu) {
+    menu.addEventListener('toggle', function() {
+      if (mobileMenu) mobileMenu.classList.toggle('has-services-submenu-open', menu.open);
+    });
+  });
+  document.addEventListener('click', function(event) {
+    document.querySelectorAll('.nav-services-dropdown[open]').forEach(function(menu) {
+      if (!menu.contains(event.target)) menu.open = false;
+    });
+  });
+  document.addEventListener('keydown', function(event) {
+    if (event.key !== 'Escape') return;
+    document.querySelectorAll('[data-services-dropdown][open]').forEach(function(menu) {
+      menu.open = false;
+    });
+  });
+
 
   /* ----------------------------------------------------------
      SCROLL HANDLER
@@ -75,7 +96,10 @@
     document.addEventListener('keydown', function(e) {
       if (e.key !== 'Tab' || !mobileMenu.classList.contains('open')) return;
 
-      var focusable = mobileMenu.querySelectorAll('a[href], button:not([disabled])');
+      var focusable = Array.prototype.filter.call(
+        mobileMenu.querySelectorAll('a[href], button:not([disabled]), .mobile-services-summary'),
+        function(element) { return element.getClientRects().length > 0; }
+      );
       if (!focusable.length) return;
 
       var first = focusable[0];
@@ -112,6 +136,11 @@
    */
   function closeMobileMenu() {
     var hadFocus = mobileMenu.contains(document.activeElement);
+
+    mobileMenu.querySelectorAll('.mobile-services-dropdown[open]').forEach(function(menu) {
+      menu.open = false;
+    });
+    mobileMenu.classList.remove('has-services-submenu-open');
 
     mobileMenu.classList.remove('open');
     mobileMenu.setAttribute('aria-hidden', 'true');

@@ -53,9 +53,9 @@
   <link rel="stylesheet" href="../css/main.css">
   <link rel="stylesheet" href="../css/animations.css">
   <link rel="stylesheet" href="../css/layout.css">
-  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/components.css?v=20261208-services-menu">
   <link rel="stylesheet" href="../css/responsive.css">
-  <link rel="stylesheet" href="../css/digital-services.css">
+  <link rel="stylesheet" href="../css/digital-services.css?v=20261208-mobile-controls">
 
   </head>
 
@@ -78,8 +78,7 @@
     <ul class="nav-links" role="list">
       <li><a class="nav-link" href="../index.html" data-i18n="nav.home">Home</a></li>
       <li><a class="nav-link" href="about.html" data-i18n="nav.about">About</a></li>
-      <li><a class="nav-link" href="services.html" data-i18n="nav.services">Services</a></li>
-      <li><a class="nav-link" href="digital-services.html" data-i18n="nav.digitalServices">Digital Services</a></li>
+      <li class="nav-services-item"><details class="nav-services-dropdown" data-services-dropdown><summary class="nav-link nav-services-trigger"><span data-i18n="nav.services">Services</span><i class="fas fa-chevron-down nav-services-chevron" aria-hidden="true"></i></summary><div class="nav-services-panel"><section class="nav-services-group"><a class="nav-services-category" href="services.html#design" data-i18n="nav.exhibitionServices">Exhibition Services</a><ul class="nav-services-list"><li><a class="nav-services-link" href="services.html#design" data-i18n="nav.customStandDesign">Custom Stand Design</a></li><li><a class="nav-services-link" href="services.html#modular" data-i18n="nav.modularBooths">Modular Booths</a></li><li><a class="nav-services-link" href="services.html#fabrication" data-i18n="nav.fabricationInstallation">Fabrication &amp; Installation</a></li><li><a class="nav-services-link" href="services.html#installation-card" data-i18n="nav.installation">On-Site Installation</a></li><li><a class="nav-services-link" href="services.html#graphics" data-i18n="nav.graphicsBranding">Graphics &amp; Branding</a></li><li><a class="nav-services-link" href="services.html#logistics" data-i18n="nav.storageLogistics">Storage &amp; Logistics</a></li></ul></section><section class="nav-services-group"><a class="nav-services-category" href="digital-services.html#website-creation" data-i18n="nav.digitalServices">Digital Services</a><ul class="nav-services-list"><li><a class="nav-services-link" href="digital-services.html#website-creation" data-i18n="nav.websiteCreation">Website Creation</a></li><li><a class="nav-services-link" href="digital-services.html#appointment-pages" data-i18n="nav.appointmentBooking">Appointment Booking</a></li><li><a class="nav-services-link" href="digital-services.html#chatbots" data-i18n="nav.chatbots">Chatbots</a></li></ul></section></div></details></li>
       <li><a class="nav-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
       <li><a class="nav-link" href="industries.html" data-i18n="nav.industries">Industries</a></li>
       <li><a class="nav-link" href="blog/index.html" data-i18n="nav.insights">Insights</a></li>
@@ -120,8 +119,7 @@
     <ul class="mobile-nav-links" role="list">
       <li><a class="mobile-nav-link" href="../index.html" data-i18n="nav.home">Home</a></li>
       <li><a class="mobile-nav-link" href="about.html" data-i18n="nav.about">About</a></li>
-      <li><a class="mobile-nav-link" href="services.html" data-i18n="nav.services">Services</a></li>
-      <li><a class="mobile-nav-link" href="digital-services.html" data-i18n="nav.digitalServices">Digital Services</a></li>
+      <li class="mobile-services-item"><details class="mobile-services-dropdown" data-services-dropdown><summary class="mobile-services-summary"><span data-i18n="nav.services">Services</span><i class="fas fa-chevron-down mobile-services-chevron" aria-hidden="true"></i></summary><div class="mobile-services-panel"><section class="mobile-services-group"><a class="mobile-services-category" href="services.html#design" data-i18n="nav.exhibitionServices">Exhibition Services</a><ul class="mobile-services-list"><li><a class="mobile-services-link" href="services.html#design" data-i18n="nav.customStandDesign">Custom Stand Design</a></li><li><a class="mobile-services-link" href="services.html#modular" data-i18n="nav.modularBooths">Modular Booths</a></li><li><a class="mobile-services-link" href="services.html#fabrication" data-i18n="nav.fabricationInstallation">Fabrication &amp; Installation</a></li><li><a class="mobile-services-link" href="services.html#installation-card" data-i18n="nav.installation">On-Site Installation</a></li><li><a class="mobile-services-link" href="services.html#graphics" data-i18n="nav.graphicsBranding">Graphics &amp; Branding</a></li><li><a class="mobile-services-link" href="services.html#logistics" data-i18n="nav.storageLogistics">Storage &amp; Logistics</a></li></ul></section><section class="mobile-services-group"><a class="mobile-services-category" href="digital-services.html#website-creation" data-i18n="nav.digitalServices">Digital Services</a><ul class="mobile-services-list"><li><a class="mobile-services-link" href="digital-services.html#website-creation" data-i18n="nav.websiteCreation">Website Creation</a></li><li><a class="mobile-services-link" href="digital-services.html#appointment-pages" data-i18n="nav.appointmentBooking">Appointment Booking</a></li><li><a class="mobile-services-link" href="digital-services.html#chatbots" data-i18n="nav.chatbots">Chatbots</a></li></ul></section></div></details></li>
       <li><a class="mobile-nav-link" href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
       <li><a class="mobile-nav-link" href="industries.html" data-i18n="nav.industries">Industries</a></li>
       <li><a class="mobile-nav-link" href="blog/index.html" data-i18n="nav.insights">Insights</a></li>
@@ -142,7 +140,7 @@
 <!-- ===== MAIN CONTENT (closed in footer.php) ===== -->
 <!-- ===== MAIN CONTENT ===== -->
 <main id="main" tabindex="-1">
-<section class="digital-hero" aria-labelledby="digital-page-title">
+<section class="digital-hero" id="website-creation" aria-labelledby="digital-page-title">
   <div class="container digital-hero-grid">
     <div class="digital-hero-copy">
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -155,76 +153,101 @@
       <a class="btn btn-primary btn-lg digital-hero-cta" href="contact.html"><span data-i18n="digitalPage.heroCta">Discuss a project</span></a>
       <p class="digital-hero-note" data-i18n="digitalPage.heroNote">The interface samples are illustrative; booking availability and chatbot behavior are configured for each project.</p>
     </div>
-    <div class="digital-hero-visual" data-ui="illustrative website preview" role="group" aria-label="Illustrative website preview">
-      <div class="digital-window digital-window--hero">
+    <div class="digital-hero-visual" data-ui="interactive website preview" role="group" aria-label="Interactive website preview">
+      <div class="digital-preview-mode" role="group" data-i18n-aria-label="digitalPage.previewModesLabel" aria-label="Preview size">
+        <span data-i18n="digitalPage.previewModesLabel">Preview size</span>
+        <button type="button" class="is-active" data-preview-size="desktop" aria-controls="websitePreviewFrame" aria-pressed="true"><i class="fas fa-desktop" aria-hidden="true"></i><span data-i18n="digitalPage.previewModeDesktop">Desktop</span></button>
+        <button type="button" data-preview-size="mobile" aria-controls="websitePreviewFrame" aria-pressed="false"><i class="fas fa-mobile-screen-button" aria-hidden="true"></i><span data-i18n="digitalPage.previewModeMobile">Mobile</span></button>
+      </div>
+      <div class="digital-preview-stage">
+      <div class="digital-window digital-window--hero" id="websitePreviewFrame">
         <div class="digital-window-bar">
-          <span class="digital-window-domain">www.example.com</span>
-          <span class="digital-window-caption" data-i18n="digitalPage.previewLabel">Example business website</span>
+            <span class="digital-window-domain">northstarwellness.example</span>
+            <span class="digital-window-caption" data-i18n="digitalPage.previewLabel">Example: Northstar Wellness</span>
         </div>
         <div class="digital-window-inner">
           <div class="digital-window-top">
-            <strong data-i18n="digitalPage.previewBrand">YOUR BUSINESS</strong>
-            <nav class="digital-site-tabs" role="tablist" data-i18n-aria-label="digitalPage.siteTabsLabel" aria-label="Sample website pages">
-              <button class="digital-site-tab is-active" type="button" role="tab" id="siteTabHome" aria-controls="sitePanelHome" aria-selected="true" data-site-tab="home" data-i18n="digitalPage.siteTabHome">Home</button>
-              <button class="digital-site-tab" type="button" role="tab" id="siteTabServices" aria-controls="sitePanelServices" aria-selected="false" data-site-tab="services" data-i18n="digitalPage.siteTabServices">Services</button>
-              <button class="digital-site-tab" type="button" role="tab" id="siteTabContact" aria-controls="sitePanelContact" aria-selected="false" data-site-tab="contact" data-i18n="digitalPage.siteTabContact">Contact</button>
-            </nav>
+            <strong data-i18n="digitalPage.previewBrand">Northstar Wellness</strong>
+            <div class="digital-window-top-actions">
+              <nav class="digital-site-tabs" role="tablist" data-i18n-aria-label="digitalPage.siteTabsLabel" aria-label="Sample website pages">
+                <button class="digital-site-tab is-active" type="button" role="tab" id="siteTabHome" aria-controls="sitePanelHome" aria-selected="true" data-site-tab="home" data-i18n="digitalPage.siteTabHome">Home</button>
+                <button class="digital-site-tab" type="button" role="tab" id="siteTabServices" aria-controls="sitePanelServices" aria-selected="false" data-site-tab="services" data-i18n="digitalPage.siteTabServices">Services</button>
+                <button class="digital-site-tab" type="button" role="tab" id="siteTabContact" aria-controls="sitePanelContact" aria-selected="false" data-site-tab="contact" data-i18n="digitalPage.siteTabContact">Contact</button>
+              </nav>
+              <div class="digital-theme-options" role="group" data-i18n-aria-label="digitalPage.previewThemeLabel" aria-label="Website theme">
+                <button class="digital-theme-choice is-active" type="button" data-preview-theme="light" aria-pressed="true"><i class="fas fa-sun" aria-hidden="true"></i><span data-i18n="digitalPage.previewThemeLight">Light</span></button>
+                <button class="digital-theme-choice" type="button" data-preview-theme="dark" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i><span data-i18n="digitalPage.previewThemeDark">Dark</span></button>
+              </div>
+            </div>
           </div>
+          <div class="digital-window-panels">
           <section class="digital-window-panel" id="sitePanelHome" role="tabpanel" aria-labelledby="siteTabHome" data-site-panel="home">
-            <p class="digital-window-kicker" data-i18n="digitalPage.previewKicker">A clearer online experience</p>
-            <h2 data-i18n="digitalPage.previewTitle">Make the next step easy.</h2>
-            <p class="digital-window-text" data-i18n="digitalPage.previewText">Explore services, ask a question, or book a conversation.</p>
-            <button class="digital-window-button" type="button" data-site-show="services" data-i18n="digitalPage.siteHomeCta">Explore services</button>
+            <p class="digital-window-kicker" data-i18n="digitalPage.previewKicker">WELLNESS · CONSULTATION · CARE</p>
+            <h2 data-i18n="digitalPage.previewTitle">A calmer path to feeling better.</h2>
+            <p class="digital-window-text" data-i18n="digitalPage.previewText">Thoughtful wellbeing sessions, clear service details, and easy booking.</p>
+            <div class="digital-window-actions">
+              <a class="digital-window-button" href="contact.html" data-i18n="digitalPage.siteRequestCta">Request a website</a>
+              <button class="digital-window-secondary" type="button" data-site-show="services" data-i18n="digitalPage.siteHomeMore">Explore services</button>
+            </div>
+            <div class="digital-window-features"><span><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="digitalPage.siteFeatureMobile">Designed for mobile</span></span><span><i class="fas fa-check" aria-hidden="true"></i> <span data-i18n="digitalPage.siteFeatureBooking">Simple online booking</span></span></div>
           </section>
           <section class="digital-window-panel" id="sitePanelServices" role="tabpanel" aria-labelledby="siteTabServices" data-site-panel="services" hidden>
-            <p class="digital-window-kicker" data-i18n="digitalPage.siteServicesKicker">Services built around your goals</p>
-            <h2 data-i18n="digitalPage.siteServicesHeadline">Make the right next step simple.</h2>
-            <p class="digital-window-text" data-i18n="digitalPage.siteServicesBody">Show what you offer, answer common questions, and guide visitors toward the right next step.</p>
-            <button class="digital-window-button" type="button" data-site-jump="appointment-pages" data-i18n="digitalPage.siteServicesCta">Try the booking preview</button>
+            <p class="digital-window-kicker" data-i18n="digitalPage.siteServicesKicker">NORTHSTAR SERVICES</p>
+            <h2 data-i18n="digitalPage.siteServicesHeadline">Find the right session for you.</h2>
+            <p class="digital-window-text" data-i18n="digitalPage.siteServicesBody">Explore focused wellbeing sessions and choose a time that fits your week.</p>
+            <button class="digital-window-button" type="button" data-site-jump="appointment-pages" data-i18n="digitalPage.siteServicesCta">See appointment options</button>
           </section>
           <section class="digital-window-panel" id="sitePanelContact" role="tabpanel" aria-labelledby="siteTabContact" data-site-panel="contact" hidden>
-            <p class="digital-window-kicker" data-i18n="digitalPage.siteContactKicker">Ready when you are</p>
-            <h2 data-i18n="digitalPage.siteContactHeadline">Let’s plan your next step.</h2>
-            <p class="digital-window-text" data-i18n="digitalPage.siteContactBody">Share what your business needs and we’ll talk through a clear digital plan.</p>
-            <a class="digital-window-button" href="contact.html" data-i18n="digitalPage.siteContactButton">Contact us</a>
+            <p class="digital-window-kicker" data-i18n="digitalPage.siteContactKicker">A CLEAR NEXT STEP</p>
+            <h2 data-i18n="digitalPage.siteContactHeadline">Let’s make a plan that fits.</h2>
+            <p class="digital-window-text" data-i18n="digitalPage.siteContactBody">Tell us what kind of support you are looking for and the studio will help you choose a next step.</p>
+            <a class="digital-window-button" href="contact.html" data-i18n="digitalPage.siteContactButton">Request a website</a>
           </section>
+          </div>
         </div>
+      </div>
       </div>
     </div>
   </div>
 </section>
 <section class="digital-chapter digital-chapter--booking" id="appointment-pages">
   <div class="container digital-chapter-grid">
-    <div class="digital-demo-panel digital-booking-demo" data-ui="illustrative appointment page" role="group" aria-label="Illustrative appointment page preview">
+    <div class="digital-demo-panel digital-booking-demo" data-ui="interactive appointment booking preview" role="group" aria-label="Interactive appointment booking preview">
       <p class="digital-demo-label" data-i18n="digitalPage.bookingDemoLabel">Example appointment page</p>
       <h3 data-i18n="digitalPage.bookingDemoTitle">Choose a time to talk</h3>
       <p data-i18n="digitalPage.bookingDemoText">Select a service and continue to the booking calendar.</p>
-      <form class="digital-booking-form" id="digitalBookingForm">
+      <form class="digital-booking-form" id="digitalBookingForm" novalidate>
         <label for="digitalBookingService" data-i18n="digitalPage.bookingServiceLabel">What do you need?</label>
         <select id="digitalBookingService" name="service">
           <option value="website" data-i18n="digitalPage.bookingServiceWebsite">Business website</option>
           <option value="booking" data-i18n="digitalPage.bookingServiceBooking">Appointment booking page</option>
           <option value="chatbot" data-i18n="digitalPage.bookingServiceChatbot">Chatbot</option>
         </select>
-        <fieldset class="digital-booking-group">
-          <legend data-i18n="digitalPage.bookingDateLabel">Choose a day</legend>
-          <div class="digital-booking-choices">
-            <button type="button" class="digital-booking-choice" data-book-day="one" aria-pressed="false" data-i18n="digitalPage.bookingDayOne">Day 1</button>
-            <button type="button" class="digital-booking-choice" data-book-day="two" aria-pressed="false" data-i18n="digitalPage.bookingDayTwo">Day 2</button>
-            <button type="button" class="digital-booking-choice" data-book-day="three" aria-pressed="false" data-i18n="digitalPage.bookingDayThree">Day 3</button>
+        <div class="digital-calendar">
+          <div class="digital-calendar-header">
+            <button type="button" class="digital-calendar-month-btn" data-calendar-prev data-i18n-aria-label="digitalPage.bookingPrevMonth" aria-label="Previous month"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+            <strong id="digitalCalendarMonth">Current month</strong>
+            <button type="button" class="digital-calendar-month-btn" data-calendar-next data-i18n-aria-label="digitalPage.bookingNextMonth" aria-label="Next month"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>
           </div>
-        </fieldset>
+          <div class="digital-calendar-weekdays" id="digitalCalendarWeekdays" aria-hidden="true"></div>
+          <div class="digital-calendar-grid" id="digitalCalendarGrid" role="grid" data-i18n-aria-label="digitalPage.bookingCalendarLabel" aria-label="Select an available date"></div>
+          <p class="digital-calendar-selection" id="digitalCalendarSelection" aria-live="polite" data-i18n="digitalPage.bookingDatePrompt">Select an available date to see open sample times.</p>
+        </div>
         <fieldset class="digital-booking-group">
           <legend data-i18n="digitalPage.bookingTimeLabel">Choose a time</legend>
           <div class="digital-booking-choices digital-booking-choices--times">
-            <button type="button" class="digital-booking-choice" data-book-time="10:00" aria-pressed="false">10:00</button>
-            <button type="button" class="digital-booking-choice" data-book-time="13:30" aria-pressed="false">13:30</button>
-            <button type="button" class="digital-booking-choice" data-book-time="16:00" aria-pressed="false">16:00</button>
+            <button type="button" class="digital-booking-choice" data-book-time="10:00" aria-pressed="false" disabled>10:00</button>
+            <button type="button" class="digital-booking-choice" data-book-time="13:30" aria-pressed="false" disabled>13:30</button>
+            <button type="button" class="digital-booking-choice" data-book-time="16:00" aria-pressed="false" disabled>16:00</button>
           </div>
         </fieldset>
+        <div class="digital-booking-contact">
+          <label for="digitalBookingName"><span data-i18n="digitalPage.bookingNameLabel">Your name</span><input id="digitalBookingName" name="name" type="text" autocomplete="name" required data-i18n-placeholder="digitalPage.bookingNamePlaceholder" placeholder="Name"></label>
+          <label for="digitalBookingEmail"><span data-i18n="digitalPage.bookingEmailLabel">Email address</span><input id="digitalBookingEmail" name="email" type="email" autocomplete="email" required data-i18n-placeholder="digitalPage.bookingEmailPlaceholder" placeholder="name@example.com"></label>
+        </div>
         <button class="digital-demo-button" type="submit" data-i18n="digitalPage.bookingConfirm">Show sample confirmation</button>
       </form>
-      <p class="digital-booking-status" id="digitalBookingStatus" role="status" aria-live="polite" data-i18n="digitalPage.bookingInitial">Select a service, day, and time to preview the booking flow.</p>
+      <p class="digital-booking-status" id="digitalBookingStatus" role="status" aria-live="polite" data-i18n="digitalPage.bookingInitial">Choose a service, date, and time, then enter your details to preview the booking flow.</p>
       <p class="digital-demo-disclaimer" data-i18n="digitalPage.bookingDemoDisclaimer">Interactive sample only; this does not reserve a real appointment.</p>
     </div>
     <div class="digital-chapter-copy">
@@ -242,9 +265,19 @@
 
     </div>
     <div class="digital-demo-panel digital-chat-demo" data-ui="interactive chatbot preview" role="group" aria-label="Interactive chatbot preview">
-      <p class="digital-demo-label" data-i18n="digitalPage.chatDemoLabel">Example conversation</p>
+      <div class="digital-chat-header">
+        <div class="digital-chat-avatar" aria-hidden="true">N</div>
+        <div class="digital-chat-agent"><strong data-i18n="digitalPage.chatBrand">Northstar Assistant</strong><span><i aria-hidden="true"></i><span data-i18n="digitalPage.chatStatus">Online · sample replies</span></span></div>
+        <button type="button" class="digital-chat-reset" id="digitalChatReset" data-i18n="digitalPage.chatReset">Reset conversation</button>
+      </div>
       <div class="digital-chat-thread" id="digitalChatThread" role="log" aria-live="polite" aria-relevant="additions">
         <div class="digital-chat-message digital-chat-message--assistant" data-i18n="digitalPage.chatGreeting">Hi! I can help with a few common questions.</div>
+      </div>
+      <div class="digital-chat-suggestions">
+        <p data-i18n="digitalPage.chatSuggestedLabel">Try a question</p>
+        <button type="button" data-chat-suggestion="booking" data-i18n="digitalPage.chatSuggestionBooking">How can I book a session?</button>
+        <button type="button" data-chat-suggestion="pricing" data-i18n="digitalPage.chatSuggestionPricing">What affects the website cost?</button>
+        <button type="button" data-chat-suggestion="chatbot" data-i18n="digitalPage.chatSuggestionChatbot">What can the chatbot help with?</button>
       </div>
       <form class="digital-chat-form" id="digitalChatForm">
         <label class="sr-only" for="digitalChatInput" data-i18n="digitalPage.chatInputLabel">Your message</label>
@@ -396,12 +429,12 @@
 
 <!-- ===== JAVASCRIPT ===== -->
 <!-- Load order: utilities → navbar → animations → forms -->
-<script src="../js/i18n.js?v=20261208-interactive-digital"></script>
+<script src="../js/i18n.js?v=20261208-preview-polish"></script>
 <script src="../js/main.js"></script>
-<script src="../js/navbar.js"></script>
+<script src="../js/navbar.js?v=20261208-services-menu"></script>
 <script src="../js/animations.js"></script>
 <script src="../js/forms.js"></script>
-<script src="../js/digital-services-demos.js"></script>
+<script src="../js/digital-services-demos.js?v=20261208-mobile-controls"></script>
 
 </body>
 </html>
